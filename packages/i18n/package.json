@@ -9,7 +9,6 @@
     "check": "bun test"
   },
   "dependencies": {
-    "i18next": "^27.1.2"
+    "i18next": "^27.2.16"
   }
 }
-

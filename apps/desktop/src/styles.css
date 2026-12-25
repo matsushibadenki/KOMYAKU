@@ -1329,6 +1329,9 @@ select:disabled,
 .story-agent-content button { padding: 6px 10px; font-size: inherit; }
 .story-agent-content p { margin: 8px 0; }
 .story-agent-list { display: flex; flex-wrap: wrap; gap: 4px; }
+.story-agent-source { margin-block: 8px; }
+.story-agent-source dl { margin-block: 6px; }
+.story-agent-source dd { margin: 0 0 4px; overflow-wrap: anywhere; }
 .story-agent-diff { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0; }
 .story-agent-diff > div { min-width: 0; border-left: 2px solid #b8b7a3; padding-left: 8px; }
 .story-agent-content pre { max-height: 240px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }

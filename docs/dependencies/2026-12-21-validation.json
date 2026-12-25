@@ -1,0 +1,58 @@
+{
+  "application": "complete",
+  "environment": {
+    "bun": "1.4.4",
+    "pinned_bun": "1.4.0",
+    "node": "26.12.1",
+    "rust": "1.99.1"
+  },
+  "snapshot": {
+    "bun": {
+      "pass": 687,
+      "skip": 25,
+      "fail": 0,
+      "check": "pass",
+      "build": "pass"
+    },
+    "pinned_bun": "frozen install, tests, check, build, sample build and sample JS tests passed",
+    "desktop_rust": {
+      "check": "pass",
+      "pass": 89,
+      "ignored": 1
+    },
+    "story_graph": {
+      "check": "pass",
+      "js_pass": 73,
+      "rust_pass": 232,
+      "rust_ignored": 21
+    },
+    "native_gpu_pass": 3,
+    "chrome_e2e_pass": 60,
+    "chrome_mermaid_cases": [
+      "multilingual flow",
+      "sequence",
+      "class",
+      "state",
+      "ER",
+      "pie",
+      "200-edge flow"
+    ],
+    "generated_acl_unchanged": true,
+    "prereleases_in_locks": 0
+  },
+  "pending": [
+    "packaged Tauri WebKit/IPC and restart",
+    "other OS",
+    "minimum Rust 1.94 execution",
+    "live PostgreSQL/SMTP/S3/AI/OAuth",
+    "upstream vendor provenance and license follow-up"
+  ],
+  "final_frozen_install": "pass",
+  "final_bun": {
+    "pass": 687,
+    "skip": 25,
+    "fail": 0
+  },
+  "git_diff_check": "pass",
+  "source_hash_guards": "original source and local Symbio dependency checked before apply; unrelated edits preserved and changed files match validated snapshot"
+}

@@ -88,6 +88,14 @@ export function StoryAgentPanel({ documentId, native, busy, options, onStage, on
       <div className="story-agent-list">{rows.map((row, index) => <button type="button" key={row.reviewId} disabled={disabled || status === 'uncertain'}
         aria-pressed={review?.reviewId === row.reviewId} onClick={() => void choose(row)}>{t('storyAgent.proposal', { count: index + 1 })}{row.status === 'attempting' ? ' ⟳' : ''}</button>)}</div>
       {review ? <section aria-label={t('storyAgent.review')}>
+        <details className="story-agent-source">
+          <summary>{t('storyAgent.source')}</summary>
+          <dl>
+            <dt>{t('storyAgent.sourceVersion')}</dt><dd><code>{review.proposal.baseVersionId}</code></dd>
+            <dt>{t('storyAgent.sourceBranch')}</dt><dd><code>{review.proposal.branchId}</code></dd>
+            <dt>{t('storyAgent.sourceHash')}</dt><dd><code>{review.proposal.baseSnapshotHash}</code></dd>
+          </dl>
+        </details>
         <div className="story-agent-diff"><div><h4>{t('storyAgent.before')}</h4><pre>{documentText(review.before.document)}</pre></div>
           <div><h4>{t('storyAgent.after')}</h4><pre>{documentText(review.after.document)}</pre></div></div>
         <details><summary>{t('storyAgent.structure')}</summary><pre>{JSON.stringify(JSON.parse(review.proposal.commandJson).operations, null, 2)}</pre></details>

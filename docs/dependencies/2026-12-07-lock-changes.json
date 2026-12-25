@@ -1,0 +1,1350 @@
+{
+  "bun.lock": [
+    {
+      "name": "@aws-sdk/checksums",
+      "before": "3.1002.7",
+      "after": "3.1002.8"
+    },
+    {
+      "name": "@aws-sdk/client-s3",
+      "before": "3.1180.0",
+      "after": "3.1185.0"
+    },
+    {
+      "name": "@aws-sdk/core",
+      "before": "3.981.2",
+      "after": "3.981.3"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-env",
+      "before": "3.972.86",
+      "after": "3.972.87"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-http",
+      "before": "3.972.88",
+      "after": "3.972.90"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-ini",
+      "before": "3.973.32",
+      "after": "3.973.34"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-login",
+      "before": "3.972.94",
+      "after": "3.972.95"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-node",
+      "before": "3.972.99",
+      "after": "3.972.101"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-process",
+      "before": "3.972.86",
+      "after": "3.972.87"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-sso",
+      "before": "3.973.30",
+      "after": "3.973.31"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-web-identity",
+      "before": "3.972.92",
+      "after": "3.972.93"
+    },
+    {
+      "name": "@aws-sdk/middleware-sdk-s3",
+      "before": "3.972.92",
+      "after": "3.972.93"
+    },
+    {
+      "name": "@aws-sdk/nested-clients",
+      "before": "3.998.5",
+      "after": "3.998.6"
+    },
+    {
+      "name": "@aws-sdk/s3-request-presigner",
+      "before": "3.1180.0",
+      "after": "3.1185.0"
+    },
+    {
+      "name": "@aws-sdk/signature-v4-multi-region",
+      "before": "3.996.52",
+      "after": "3.996.53"
+    },
+    {
+      "name": "@aws-sdk/token-providers",
+      "before": "3.1177.0",
+      "after": "3.1185.0"
+    },
+    {
+      "name": "@aws-sdk/types",
+      "before": "3.975.1",
+      "after": "3.975.2"
+    },
+    {
+      "name": "@aws-sdk/xml-builder",
+      "before": "3.972.43",
+      "after": "3.972.44"
+    },
+    {
+      "name": "@fontsource-variable/newsreader",
+      "before": "5.3.0",
+      "after": "5.3.1"
+    },
+    {
+      "name": "@fontsource/ibm-plex-sans",
+      "before": "5.3.0",
+      "after": "5.3.1"
+    },
+    {
+      "name": "@playwright/test",
+      "before": "1.65.1",
+      "after": "1.65.2"
+    },
+    {
+      "name": "@rolldown/pluginutils",
+      "before": "1.0.1",
+      "after": "1.1.1"
+    },
+    {
+      "name": "@smithy/core",
+      "before": "3.41.1",
+      "after": "3.42.0"
+    },
+    {
+      "name": "@smithy/credential-provider-imds",
+      "before": "4.5.2",
+      "after": "4.6.0"
+    },
+    {
+      "name": "@smithy/credential-provider-imds/@smithy/core",
+      "before": "3.35.2",
+      "after": null
+    },
+    {
+      "name": "@smithy/credential-provider-imds/@smithy/types",
+      "before": "4.19.0",
+      "after": null
+    },
+    {
+      "name": "@smithy/fetch-http-handler/@smithy/types",
+      "before": null,
+      "after": "4.20.0"
+    },
+    {
+      "name": "@smithy/node-http-handler/@smithy/types",
+      "before": null,
+      "after": "4.20.0"
+    },
+    {
+      "name": "@smithy/signature-v4",
+      "before": "5.7.5",
+      "after": "5.7.6"
+    },
+    {
+      "name": "@smithy/signature-v4/@smithy/core",
+      "before": "3.38.1",
+      "after": null
+    },
+    {
+      "name": "@smithy/signature-v4/@smithy/types",
+      "before": "4.19.0",
+      "after": null
+    },
+    {
+      "name": "@smithy/types",
+      "before": "4.20.0",
+      "after": "4.21.0"
+    },
+    {
+      "name": "@tauri-apps/plugin-sql",
+      "before": "2.6.0",
+      "after": "2.7.0"
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "before": "6.3.0",
+      "after": "6.3.1"
+    },
+    {
+      "name": "i18next",
+      "before": "27.2.10",
+      "after": "27.2.11"
+    },
+    {
+      "name": "mermaid",
+      "before": "12.4.0",
+      "after": "12.4.1"
+    },
+    {
+      "name": "nodemailer",
+      "before": "10.6.1",
+      "after": "10.6.4"
+    },
+    {
+      "name": "playwright",
+      "before": "1.65.1",
+      "after": "1.65.2"
+    },
+    {
+      "name": "playwright-core",
+      "before": "1.65.1",
+      "after": "1.65.2"
+    },
+    {
+      "name": "prosemirror-history",
+      "before": "1.5.2",
+      "after": "1.5.3"
+    },
+    {
+      "name": "prosemirror-view",
+      "before": "1.44.0",
+      "after": "1.44.1"
+    },
+    {
+      "name": "rolldown/@rolldown/pluginutils",
+      "before": null,
+      "after": "1.0.1"
+    },
+    {
+      "name": "vite",
+      "before": "8.4.0",
+      "after": "8.4.1"
+    }
+  ],
+  "apps/desktop/src-tauri/Cargo.lock": [
+    {
+      "name": "android_system_properties",
+      "before": [
+        "0.1.6"
+      ],
+      "after": [
+        "0.1.7"
+      ]
+    },
+    {
+      "name": "async-process",
+      "before": [
+        "2.5.0"
+      ],
+      "after": [
+        "2.6.0"
+      ]
+    },
+    {
+      "name": "async-signal",
+      "before": [
+        "0.2.14"
+      ],
+      "after": [
+        "0.2.15"
+      ]
+    },
+    {
+      "name": "async-task",
+      "before": [
+        "4.7.1"
+      ],
+      "after": [
+        "4.8.0"
+      ]
+    },
+    {
+      "name": "base64ct",
+      "before": [
+        "1.8.3"
+      ],
+      "after": null
+    },
+    {
+      "name": "brotli",
+      "before": [
+        "9.1.3"
+      ],
+      "after": [
+        "9.1.5"
+      ]
+    },
+    {
+      "name": "brotli-decompressor",
+      "before": [
+        "6.4.1"
+      ],
+      "after": [
+        "6.4.2"
+      ]
+    },
+    {
+      "name": "byteorder",
+      "before": [
+        "1.5.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.12.0"
+      ],
+      "after": [
+        "1.13.0"
+      ]
+    },
+    {
+      "name": "chacha20",
+      "before": null,
+      "after": [
+        "0.10.2"
+      ]
+    },
+    {
+      "name": "const-oid",
+      "before": [
+        "0.10.3",
+        "0.9.6"
+      ],
+      "after": [
+        "0.10.3"
+      ]
+    },
+    {
+      "name": "ctutils",
+      "before": [
+        "0.4.8"
+      ],
+      "after": [
+        "0.4.9"
+      ]
+    },
+    {
+      "name": "der",
+      "before": [
+        "0.7.10"
+      ],
+      "after": null
+    },
+    {
+      "name": "etcetera",
+      "before": [
+        "0.8.0"
+      ],
+      "after": [
+        "0.11.0"
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "before": [
+        "0.1.16"
+      ],
+      "after": [
+        "0.1.17"
+      ]
+    },
+    {
+      "name": "flume",
+      "before": [
+        "0.11.1"
+      ],
+      "after": [
+        "0.12.0"
+      ]
+    },
+    {
+      "name": "foldhash",
+      "before": [
+        "0.1.5",
+        "0.2.0"
+      ],
+      "after": [
+        "0.2.0"
+      ]
+    },
+    {
+      "name": "futures-lite",
+      "before": [
+        "2.6.1"
+      ],
+      "after": [
+        "2.7.0"
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "before": [
+        "0.12.3",
+        "0.15.5",
+        "0.17.2"
+      ],
+      "after": [
+        "0.12.3",
+        "0.16.1",
+        "0.17.2"
+      ]
+    },
+    {
+      "name": "hashlink",
+      "before": [
+        "0.10.0"
+      ],
+      "after": [
+        "0.11.1"
+      ]
+    },
+    {
+      "name": "hkdf",
+      "before": [
+        "0.12.4",
+        "0.13.0"
+      ],
+      "after": [
+        "0.13.0"
+      ]
+    },
+    {
+      "name": "hmac",
+      "before": [
+        "0.12.1",
+        "0.13.0"
+      ],
+      "after": [
+        "0.13.0"
+      ]
+    },
+    {
+      "name": "home",
+      "before": [
+        "0.5.12"
+      ],
+      "after": null
+    },
+    {
+      "name": "http",
+      "before": [
+        "1.5.0"
+      ],
+      "after": [
+        "1.6.0"
+      ]
+    },
+    {
+      "name": "javascriptcore-rs",
+      "before": [
+        "2.0.0"
+      ],
+      "after": [
+        "2.1.0"
+      ]
+    },
+    {
+      "name": "javascriptcore-rs-sys",
+      "before": [
+        "2.0.0"
+      ],
+      "after": [
+        "2.1.0"
+      ]
+    },
+    {
+      "name": "jiff",
+      "before": [
+        "0.2.46",
+        "1.0.3"
+      ],
+      "after": [
+        "0.2.46",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "jiff-core",
+      "before": [
+        "0.1.8",
+        "1.0.2"
+      ],
+      "after": [
+        "0.1.8",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "jiff-static",
+      "before": [
+        "0.2.46",
+        "1.0.3"
+      ],
+      "after": [
+        "0.2.46",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "lazy_static",
+      "before": [
+        "1.5.1"
+      ],
+      "after": null
+    },
+    {
+      "name": "libm",
+      "before": [
+        "0.2.16"
+      ],
+      "after": null
+    },
+    {
+      "name": "libsqlite3-sys",
+      "before": [
+        "0.30.1"
+      ],
+      "after": [
+        "0.40.0"
+      ]
+    },
+    {
+      "name": "md-5",
+      "before": [
+        "0.10.6"
+      ],
+      "after": [
+        "0.11.0"
+      ]
+    },
+    {
+      "name": "memchr",
+      "before": [
+        "2.8.3"
+      ],
+      "after": [
+        "2.8.4"
+      ]
+    },
+    {
+      "name": "muda",
+      "before": [
+        "0.22.0"
+      ],
+      "after": [
+        "0.22.2"
+      ]
+    },
+    {
+      "name": "num-bigint-dig",
+      "before": [
+        "0.8.6"
+      ],
+      "after": null
+    },
+    {
+      "name": "objc2-system-configuration",
+      "before": null,
+      "after": [
+        "0.3.2"
+      ]
+    },
+    {
+      "name": "pem-rfc7468",
+      "before": [
+        "0.7.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "pin-project-lite",
+      "before": [
+        "0.2.18"
+      ],
+      "after": [
+        "0.2.19"
+      ]
+    },
+    {
+      "name": "pkcs1",
+      "before": [
+        "0.7.5"
+      ],
+      "after": null
+    },
+    {
+      "name": "pkcs8",
+      "before": [
+        "0.10.2"
+      ],
+      "after": null
+    },
+    {
+      "name": "plain",
+      "before": [
+        "0.2.3"
+      ],
+      "after": null
+    },
+    {
+      "name": "polling",
+      "before": [
+        "3.11.0"
+      ],
+      "after": [
+        "3.12.0"
+      ]
+    },
+    {
+      "name": "rand",
+      "before": [
+        "0.8.8",
+        "0.9.5"
+      ],
+      "after": [
+        "0.10.4",
+        "0.8.8",
+        "0.9.5"
+      ]
+    },
+    {
+      "name": "rand_core",
+      "before": [
+        "0.6.4",
+        "0.9.5"
+      ],
+      "after": [
+        "0.10.1",
+        "0.6.4",
+        "0.9.5"
+      ]
+    },
+    {
+      "name": "redox_syscall",
+      "before": [
+        "0.5.18",
+        "0.9.5"
+      ],
+      "after": [
+        "0.5.18"
+      ]
+    },
+    {
+      "name": "rsa",
+      "before": [
+        "0.9.10"
+      ],
+      "after": null
+    },
+    {
+      "name": "rustc-hash",
+      "before": [
+        "2.1.3"
+      ],
+      "after": [
+        "2.1.4"
+      ]
+    },
+    {
+      "name": "ryu",
+      "before": [
+        "1.0.23"
+      ],
+      "after": null
+    },
+    {
+      "name": "serde_json",
+      "before": [
+        "1.0.154"
+      ],
+      "after": [
+        "1.0.156"
+      ]
+    },
+    {
+      "name": "serde_urlencoded",
+      "before": [
+        "0.7.1"
+      ],
+      "after": null
+    },
+    {
+      "name": "sha1",
+      "before": [
+        "0.10.7"
+      ],
+      "after": [
+        "0.11.0"
+      ]
+    },
+    {
+      "name": "sha2",
+      "before": [
+        "0.10.9",
+        "0.11.2"
+      ],
+      "after": [
+        "0.10.9",
+        "0.11.3"
+      ]
+    },
+    {
+      "name": "signal-hook-registry",
+      "before": [
+        "1.4.8"
+      ],
+      "after": [
+        "1.4.9"
+      ]
+    },
+    {
+      "name": "signature",
+      "before": [
+        "2.2.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "spki",
+      "before": [
+        "0.7.3"
+      ],
+      "after": null
+    },
+    {
+      "name": "sqlx",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-core",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-macros",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-macros-core",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-mysql",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-postgres",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "sqlx-sqlite",
+      "before": [
+        "0.8.6"
+      ],
+      "after": [
+        "0.9.1"
+      ]
+    },
+    {
+      "name": "subtle",
+      "before": [
+        "2.6.1"
+      ],
+      "after": null
+    },
+    {
+      "name": "sync_wrapper",
+      "before": [
+        "1.0.2"
+      ],
+      "after": [
+        "1.0.3"
+      ]
+    },
+    {
+      "name": "tauri-plugin-sql",
+      "before": [
+        "2.6.0"
+      ],
+      "after": [
+        "2.7.0"
+      ]
+    },
+    {
+      "name": "wasite",
+      "before": [
+        "0.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "webkit2gtk",
+      "before": [
+        "3.0.0"
+      ],
+      "after": [
+        "3.1.0"
+      ]
+    },
+    {
+      "name": "webkit2gtk-sys",
+      "before": [
+        "3.0.0"
+      ],
+      "after": [
+        "3.1.0"
+      ]
+    },
+    {
+      "name": "whoami",
+      "before": [
+        "1.6.1"
+      ],
+      "after": [
+        "2.1.3"
+      ]
+    },
+    {
+      "name": "windows-link",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.101.0",
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "before": [
+        "0.45.0",
+        "0.48.0",
+        "0.61.2"
+      ],
+      "after": [
+        "0.101.0",
+        "0.45.0",
+        "0.61.2"
+      ]
+    },
+    {
+      "name": "windows-targets",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_aarch64_gnullvm",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_aarch64_msvc",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_i686_gnu",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_i686_msvc",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnu",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_x86_64_gnullvm",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    },
+    {
+      "name": "windows_x86_64_msvc",
+      "before": [
+        "0.42.2",
+        "0.48.5"
+      ],
+      "after": [
+        "0.42.2"
+      ]
+    }
+  ],
+  "samples/story-graph/Cargo.lock": [
+    {
+      "name": "android_system_properties",
+      "before": [
+        "0.1.6"
+      ],
+      "after": [
+        "0.1.7"
+      ]
+    },
+    {
+      "name": "async-fs",
+      "before": [
+        "2.2.0"
+      ],
+      "after": [
+        "2.3.0"
+      ]
+    },
+    {
+      "name": "async-process",
+      "before": [
+        "2.5.0"
+      ],
+      "after": [
+        "2.6.0"
+      ]
+    },
+    {
+      "name": "async-signal",
+      "before": [
+        "0.2.14"
+      ],
+      "after": [
+        "0.2.15"
+      ]
+    },
+    {
+      "name": "async-task",
+      "before": [
+        "4.7.1"
+      ],
+      "after": [
+        "4.8.0"
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "before": [
+        "0.10.4",
+        "0.12.1"
+      ],
+      "after": [
+        "0.12.1"
+      ]
+    },
+    {
+      "name": "brotli",
+      "before": [
+        "9.1.3"
+      ],
+      "after": [
+        "9.1.5"
+      ]
+    },
+    {
+      "name": "brotli-decompressor",
+      "before": [
+        "5.0.3",
+        "6.4.1"
+      ],
+      "after": [
+        "5.0.3",
+        "6.4.2"
+      ]
+    },
+    {
+      "name": "byteorder",
+      "before": [
+        "1.5.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.12.0"
+      ],
+      "after": [
+        "1.13.0"
+      ]
+    },
+    {
+      "name": "chacha20",
+      "before": [
+        "0.10.2"
+      ],
+      "after": null
+    },
+    {
+      "name": "cpufeatures",
+      "before": [
+        "0.2.17",
+        "0.3.1"
+      ],
+      "after": [
+        "0.3.1"
+      ]
+    },
+    {
+      "name": "crypto-common",
+      "before": [
+        "0.1.7",
+        "0.2.2"
+      ],
+      "after": [
+        "0.2.2"
+      ]
+    },
+    {
+      "name": "digest",
+      "before": [
+        "0.10.7",
+        "0.11.3"
+      ],
+      "after": [
+        "0.11.3"
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "before": [
+        "0.1.16"
+      ],
+      "after": [
+        "0.1.17"
+      ]
+    },
+    {
+      "name": "fontconfig-parser",
+      "before": [
+        "0.5.8"
+      ],
+      "after": [
+        "0.5.9"
+      ]
+    },
+    {
+      "name": "futures-lite",
+      "before": [
+        "2.6.1"
+      ],
+      "after": [
+        "2.7.0"
+      ]
+    },
+    {
+      "name": "generic-array",
+      "before": [
+        "0.14.7"
+      ],
+      "after": null
+    },
+    {
+      "name": "http",
+      "before": [
+        "1.5.0"
+      ],
+      "after": [
+        "1.6.0"
+      ]
+    },
+    {
+      "name": "image-webp",
+      "before": [
+        "0.2.4"
+      ],
+      "after": [
+        "0.2.5"
+      ]
+    },
+    {
+      "name": "javascriptcore-rs",
+      "before": [
+        "2.0.0"
+      ],
+      "after": [
+        "2.1.0"
+      ]
+    },
+    {
+      "name": "javascriptcore-rs-sys",
+      "before": [
+        "2.0.0"
+      ],
+      "after": [
+        "2.1.0"
+      ]
+    },
+    {
+      "name": "jiff",
+      "before": [
+        "0.2.46",
+        "1.0.3"
+      ],
+      "after": [
+        "0.2.46",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "jiff-core",
+      "before": [
+        "0.1.8",
+        "1.0.2"
+      ],
+      "after": [
+        "0.1.8",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "jiff-static",
+      "before": [
+        "0.2.46",
+        "1.0.3"
+      ],
+      "after": [
+        "0.2.46",
+        "1.1.0"
+      ]
+    },
+    {
+      "name": "lopdf",
+      "before": [
+        "0.47.0"
+      ],
+      "after": [
+        "0.48.0"
+      ]
+    },
+    {
+      "name": "memchr",
+      "before": [
+        "2.8.3"
+      ],
+      "after": [
+        "2.8.4"
+      ]
+    },
+    {
+      "name": "muda",
+      "before": [
+        "0.22.0"
+      ],
+      "after": [
+        "0.22.2"
+      ]
+    },
+    {
+      "name": "pin-project-lite",
+      "before": [
+        "0.2.18"
+      ],
+      "after": [
+        "0.2.19"
+      ]
+    },
+    {
+      "name": "polling",
+      "before": [
+        "3.11.0"
+      ],
+      "after": [
+        "3.12.0"
+      ]
+    },
+    {
+      "name": "rand",
+      "before": [
+        "0.10.4",
+        "0.9.5"
+      ],
+      "after": [
+        "0.9.5"
+      ]
+    },
+    {
+      "name": "rand_core",
+      "before": [
+        "0.10.1",
+        "0.9.5"
+      ],
+      "after": [
+        "0.9.5"
+      ]
+    },
+    {
+      "name": "roxmltree",
+      "before": [
+        "0.20.0"
+      ],
+      "after": [
+        "0.20.0",
+        "0.21.2"
+      ]
+    },
+    {
+      "name": "rustc-hash",
+      "before": [
+        "1.1.0",
+        "2.1.3"
+      ],
+      "after": [
+        "1.1.0",
+        "2.1.4"
+      ]
+    },
+    {
+      "name": "rustls",
+      "before": [
+        "0.23.46"
+      ],
+      "after": [
+        "0.23.48"
+      ]
+    },
+    {
+      "name": "serde_json",
+      "before": [
+        "1.0.154"
+      ],
+      "after": [
+        "1.0.156"
+      ]
+    },
+    {
+      "name": "sha2",
+      "before": [
+        "0.10.9",
+        "0.11.2"
+      ],
+      "after": [
+        "0.11.3"
+      ]
+    },
+    {
+      "name": "signal-hook-registry",
+      "before": [
+        "1.4.8"
+      ],
+      "after": [
+        "1.4.9"
+      ]
+    },
+    {
+      "name": "sync_wrapper",
+      "before": [
+        "1.0.2"
+      ],
+      "after": [
+        "1.0.3"
+      ]
+    },
+    {
+      "name": "webkit2gtk",
+      "before": [
+        "3.0.0"
+      ],
+      "after": [
+        "3.1.0"
+      ]
+    },
+    {
+      "name": "webkit2gtk-sys",
+      "before": [
+        "3.0.0"
+      ],
+      "after": [
+        "3.1.0"
+      ]
+    },
+    {
+      "name": "windows-link",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.101.0",
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "windows-sys",
+      "before": [
+        "0.45.0",
+        "0.52.0",
+        "0.60.2",
+        "0.61.2"
+      ],
+      "after": [
+        "0.101.0",
+        "0.45.0",
+        "0.52.0",
+        "0.60.2",
+        "0.61.2"
+      ]
+    }
+  ]
+}

@@ -521,7 +521,7 @@ mod workspace_tests {
                 "story_workspace_receipts",
                 "story_workspace_assets",
             ] {
-                let count: i64 = sqlx::query_scalar(&format!("SELECT COUNT(*) FROM {table}"))
+                let count: i64 = sqlx::query_scalar(sqlx::AssertSqlSafe(format!("SELECT COUNT(*) FROM {table}")))
                     .fetch_one(&pool)
                     .await
                     .unwrap();

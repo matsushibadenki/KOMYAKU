@@ -8,6 +8,6 @@ unge-core = { path = "../unge-core" }
 unge-executor = { path = "../unge-executor" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sha2 = "0.10"
+sha2 = "0.11.3"
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 futures = "0.3"

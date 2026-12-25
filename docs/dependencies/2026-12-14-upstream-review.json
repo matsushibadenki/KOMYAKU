@@ -1,0 +1,49 @@
+{
+  "hono": {
+    "sources": [
+      "https://github.com/honojs/hono/releases/tag/v5.0.2",
+      "https://github.com/honojs/hono/blob/v5.0.2/docs/MIGRATION.md",
+      "https://registry.npmjs.org/@hono/bun/1.0.1"
+    ],
+    "decision": "Adopt 5.0.2 with official stable @hono/bun 1.0.1. Existing server uses ESM. Move getConnInfo import from removed hono/bun export. Add real loopback regression to verify socket peer, ignoring spoofed forwarded headers. Review changed error/body/query/JSON/wildcard behavior against existing auth, CORS, body-limit, routes and error tests. No Hono signed cookies or JSX are used; existing auth session format remains unchanged."
+  },
+  "tauri": {
+    "sources": [
+      "https://github.com/tauri-apps/tauri/releases/tag/tauri-v2.13.1",
+      "https://github.com/tauri-apps/tauri/releases/tag/tauri-runtime-wry-v2.14.0",
+      "https://docs.rs/crate/tauri/2.13.1/source/Cargo.toml"
+    ],
+    "decision": "Coordinate Tauri 2.13.1 with its declared runtime-wry ~2.14.0 requirement. Review runtime breaking changes to public Message enums/main-thread dispatch: host input bridge uses generic Message and Tao WindowEvent, not removed variants. Compile and test the full sample, check ACL and explicit GPU regressions. Packaged dock/float is Pending."
+  },
+  "vite": {
+    "source": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+    "decision": "Adopt stable patch, verify complete installed graph excludes prereleases, project-pinned Bun 1.4.0 and Chrome E2E."
+  },
+  "playwright": {
+    "source": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+    "decision": "Adopt stable minor, use existing Chrome channel and configuration. New retry controls are optional; do not change retry policy."
+  },
+  "i18next": {
+    "source": "https://github.com/i18next/i18next/releases/tag/v27.2.12",
+    "decision": "Adopt formatter/backend fixes with returnEmptyString behavior and locale regressions retained."
+  },
+  "nodemailer": {
+    "source": "https://github.com/nodemailer/nodemailer/releases/tag/v10.6.7",
+    "decision": "Adopt address-parser fixes; malformed multiple-mailbox entries can now be rejected. Application notification email is schema-validated; retain existing accepted/rejected recipient and three-locale notification tests. Real SMTP delivery is Pending."
+  },
+  "prosemirror": {
+    "source": "https://github.com/ProseMirror/prosemirror-view/blob/master/CHANGELOG.md",
+    "decision": "Inspected publisher 1.44.2/1.44.3 changelog in installed package: Safari shadow-root, click handlers and selection fixes. Retain current editor API and validate existing tests/E2E; native WebKit package QA remains Pending."
+  },
+  "unicode": {
+    "source": "https://crates.io/crates/unicode-segmentation/1.14.0",
+    "decision": "Adopt stable 1.14.0 (MSRV 1.85), validate existing grapheme/text/PDF and three-locale GPU cases. No Rust floor increase needed."
+  },
+  "vendor": {
+    "decision": "Retain UNGE local snapshot/renderer/atomic-state changes and MIT/Apache licenses. All manifest dependencies audited; no new vendor source migration this week. Recorded upstream path is absent. Found Synth/Vendor/UNGE, but it is a separate adapted reference without the full upstream Rust crate workspace and cannot replace this snapshot. Git widget upstream explicit license remains unconfirmed; do not replace it."
+  },
+  "rustls": {
+    "source": "https://docs.rs/rustls/0.23.49/rustls/crypto/ring/fn.default_provider.html",
+    "decision": "Keep explicit ring/WebPKI roots and redirect-none policy validated by six transport regressions. Published provider declaration has a deprecation notice since 0.23.48 for lack of post-quantum algorithms. Do not silently replace the crypto/trust configuration during this patch update; evaluate a coordinated provider migration later."
+  }
+}

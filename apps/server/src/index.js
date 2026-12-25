@@ -1,7 +1,7 @@
 import { createApp } from "./app.js";
 import { loadRuntimeConfig } from "./config.js";
 import { createDatabase } from "./database/client.js";
-import { getConnInfo } from "hono/bun";
+import { getConnInfo } from "@hono/bun";
 import { createAuthRateLimitRepository } from "./repositories/auth-rate-limit-repository.js";
 import { createIdentityRepository } from "./repositories/identity-repository.js";
 import { createOutboxRepository } from "./repositories/outbox-repository.js";

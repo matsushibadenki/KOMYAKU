@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14 JST",
+  "environment": {
+    "bun": "1.4.4",
+    "node": "26.12.1",
+    "rust": "1.99.1",
+    "project_pinned_bun": "1.4.0",
+    "declared_desktop_rust_minimum": "1.94"
+  },
+  "rust_commands": {
+    "rust-check": 0,
+    "rust-test": 0,
+    "story-check": 0,
+    "gpu": 0
+  },
+  "pinned_bun_commands": {
+    "install": 0,
+    "test": 0,
+    "check": 0,
+    "build": 0,
+    "story-build": 0,
+    "story-test": 0
+  },
+  "bun": {
+    "passed": 687,
+    "skipped": 25,
+    "failed": 0,
+    "check": 0,
+    "build": 0
+  },
+  "desktop_rust": {
+    "passed": 89,
+    "failed": 0,
+    "ignored": 1
+  },
+  "story_graph": {
+    "js_passed": 73,
+    "rust_passed": 232,
+    "rust_failed": 0,
+    "rust_ignored": 21
+  },
+  "explicit_gpu": {
+    "passed": 3,
+    "failed": 0
+  },
+  "chrome_e2e": {
+    "passed": 60,
+    "port": 1442
+  },
+  "renderer_acl": {
+    "boundary_tests_passed": 10,
+    "generated_manifest_semantically_unchanged": true
+  },
+  "prerelease_packages": 0,
+  "resolved_failures": [
+    "First build could not resolve removed hono/bun export; migrated to official @hono/bun 1.0.1 and reran test/check/build successfully."
+  ],
+  "notes": [
+    "Explicit ring provider deprecation is retained without silent crypto/trust-policy change; six TLS transport regressions pass.",
+    "Existing bundle-size/dynamic-import and block 0.1.6 future-Rust warnings remain."
+  ],
+  "pending": [
+    "25 PostgreSQL integration tests",
+    "Live SMTP/S3/AI/OAuth",
+    "Other operating systems",
+    "Packaged native WebKit/docking/floating/dialogs",
+    "Minimum Rust execution",
+    "Unavailable recorded local UNGE upstream snapshot",
+    "Git widget explicit upstream license"
+  ],
+  "application": "complete",
+  "source_guards": {
+    "all_original_komyaku_and_symbio_hashes_before_application": true,
+    "unrelated_sources_and_prior_changes_preserved": true,
+    "adopted_files_match_tested_snapshot": true
+  },
+  "final_frozen_install": 0,
+  "final_bun": {
+    "passed": 687,
+    "skipped": 25,
+    "failed": 0
+  },
+  "git_diff_check": 0
+}

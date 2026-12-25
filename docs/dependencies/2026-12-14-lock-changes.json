@@ -1,0 +1,1184 @@
+{
+  "bun.lock": [
+    {
+      "name": "@aws-sdk/checksums",
+      "before": "3.1002.8",
+      "after": "3.1002.9"
+    },
+    {
+      "name": "@aws-sdk/client-s3",
+      "before": "3.1185.0",
+      "after": "3.1189.0"
+    },
+    {
+      "name": "@aws-sdk/core",
+      "before": "3.981.3",
+      "after": "3.981.4"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-env",
+      "before": "3.972.87",
+      "after": "3.972.88"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-http",
+      "before": "3.972.90",
+      "after": "3.972.91"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-ini",
+      "before": "3.973.34",
+      "after": "3.973.35"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-login",
+      "before": "3.972.95",
+      "after": "3.972.96"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-node",
+      "before": "3.972.101",
+      "after": "3.972.102"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-process",
+      "before": "3.972.87",
+      "after": "3.972.88"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-sso",
+      "before": "3.973.31",
+      "after": "3.973.32"
+    },
+    {
+      "name": "@aws-sdk/credential-provider-web-identity",
+      "before": "3.972.93",
+      "after": "3.972.94"
+    },
+    {
+      "name": "@aws-sdk/middleware-sdk-s3",
+      "before": "3.972.93",
+      "after": "3.972.95"
+    },
+    {
+      "name": "@aws-sdk/nested-clients",
+      "before": "3.998.6",
+      "after": "3.998.7"
+    },
+    {
+      "name": "@aws-sdk/s3-request-presigner",
+      "before": "3.1185.0",
+      "after": "3.1189.0"
+    },
+    {
+      "name": "@aws-sdk/token-providers",
+      "before": "3.1185.0",
+      "after": "3.1188.0"
+    },
+    {
+      "name": "@aws-sdk/xml-builder",
+      "before": "3.972.44",
+      "after": "3.972.45"
+    },
+    {
+      "name": "@hono/bun",
+      "before": null,
+      "after": "1.0.1"
+    },
+    {
+      "name": "@oxc-project/types",
+      "before": "0.160.0",
+      "after": "0.161.0"
+    },
+    {
+      "name": "@playwright/test",
+      "before": "1.65.2",
+      "after": "1.66.0"
+    },
+    {
+      "name": "@rolldown/binding-android-arm-eabi",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-android-arm64",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-darwin-arm64",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-darwin-x64",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-freebsd-x64",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-musl",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-openharmony-arm64",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-wasm32-wasi",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "@tauri-apps/cli",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-darwin-arm64",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-darwin-x64",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-arm-gnueabihf",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-arm64-gnu",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-arm64-musl",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-riscv64-gnu",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-x64-gnu",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-linux-x64-musl",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-win32-arm64-msvc",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-win32-ia32-msvc",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "@tauri-apps/cli-win32-x64-msvc",
+      "before": "2.13.0",
+      "after": "2.13.1"
+    },
+    {
+      "name": "hono",
+      "before": "4.13.23",
+      "after": "5.0.2"
+    },
+    {
+      "name": "i18next",
+      "before": "27.2.11",
+      "after": "27.2.12"
+    },
+    {
+      "name": "nodemailer",
+      "before": "10.6.4",
+      "after": "10.6.7"
+    },
+    {
+      "name": "playwright",
+      "before": "1.65.2",
+      "after": "1.66.0"
+    },
+    {
+      "name": "playwright-core",
+      "before": "1.65.2",
+      "after": "1.66.0"
+    },
+    {
+      "name": "prosemirror-view",
+      "before": "1.44.1",
+      "after": "1.44.3"
+    },
+    {
+      "name": "rolldown",
+      "before": "1.3.4",
+      "after": "1.4.0"
+    },
+    {
+      "name": "rolldown/@rolldown/pluginutils",
+      "before": "1.0.1",
+      "after": null
+    },
+    {
+      "name": "vite",
+      "before": "8.4.1",
+      "after": "8.4.2"
+    }
+  ],
+  "apps/desktop/src-tauri/Cargo.lock": [
+    {
+      "name": "android_system_properties",
+      "before": [
+        "0.1.7"
+      ],
+      "after": null
+    },
+    {
+      "name": "block-buffer",
+      "before": [
+        "0.10.4",
+        "0.12.1"
+      ],
+      "after": [
+        "0.10.4",
+        "0.12.2"
+      ]
+    },
+    {
+      "name": "borsh",
+      "before": [
+        "1.8.1"
+      ],
+      "after": [
+        "1.9.0"
+      ]
+    },
+    {
+      "name": "borsh-derive",
+      "before": [
+        "1.8.1"
+      ],
+      "after": [
+        "1.9.0"
+      ]
+    },
+    {
+      "name": "bs58",
+      "before": [
+        "0.5.1"
+      ],
+      "after": null
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.13.0"
+      ],
+      "after": [
+        "1.14.0"
+      ]
+    },
+    {
+      "name": "chrono",
+      "before": [
+        "0.4.45"
+      ],
+      "after": null
+    },
+    {
+      "name": "combine",
+      "before": [
+        "4.6.9"
+      ],
+      "after": [
+        "4.6.10"
+      ]
+    },
+    {
+      "name": "cookie",
+      "before": [
+        "0.18.3"
+      ],
+      "after": [
+        "0.18.4"
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "before": [
+        "0.2.17",
+        "0.3.1"
+      ],
+      "after": [
+        "0.2.17",
+        "0.3.2"
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "before": [
+        "0.1.17"
+      ],
+      "after": [
+        "0.1.18"
+      ]
+    },
+    {
+      "name": "getrandom",
+      "before": [
+        "0.2.17",
+        "0.3.4",
+        "0.4.3"
+      ],
+      "after": [
+        "0.2.17",
+        "0.3.4",
+        "0.4.4"
+      ]
+    },
+    {
+      "name": "hybrid-array",
+      "before": [
+        "0.4.15"
+      ],
+      "after": [
+        "0.4.16"
+      ]
+    },
+    {
+      "name": "hyper",
+      "before": [
+        "1.13.0"
+      ],
+      "after": [
+        "1.13.1"
+      ]
+    },
+    {
+      "name": "hyper-util",
+      "before": [
+        "0.1.21"
+      ],
+      "after": [
+        "0.1.22"
+      ]
+    },
+    {
+      "name": "iana-time-zone",
+      "before": [
+        "0.1.65"
+      ],
+      "after": null
+    },
+    {
+      "name": "iana-time-zone-haiku",
+      "before": [
+        "0.1.2"
+      ],
+      "after": null
+    },
+    {
+      "name": "indexmap",
+      "before": [
+        "1.9.3",
+        "2.14.2"
+      ],
+      "after": [
+        "1.9.3",
+        "2.15.0"
+      ]
+    },
+    {
+      "name": "jiff",
+      "before": [
+        "0.2.46",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-core",
+      "before": [
+        "0.1.8",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-static",
+      "before": [
+        "0.2.46",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-tzdb",
+      "before": [
+        "0.1.10",
+        "1.0.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "before": [
+        "0.1.3",
+        "1.0.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "mio",
+      "before": [
+        "1.2.5"
+      ],
+      "after": [
+        "1.2.6"
+      ]
+    },
+    {
+      "name": "moxcms",
+      "before": [
+        "0.8.1"
+      ],
+      "after": [
+        "0.8.2"
+      ]
+    },
+    {
+      "name": "portable-atomic",
+      "before": [
+        "1.15.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "portable-atomic-util",
+      "before": [
+        "0.2.8"
+      ],
+      "after": null
+    },
+    {
+      "name": "pxfm",
+      "before": [
+        "0.1.30"
+      ],
+      "after": [
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "r-efi",
+      "before": [
+        "5.3.0",
+        "6.0.0"
+      ],
+      "after": [
+        "5.3.0",
+        "7.2.0"
+      ]
+    },
+    {
+      "name": "rand",
+      "before": [
+        "0.10.4",
+        "0.8.8",
+        "0.9.5"
+      ],
+      "after": [
+        "0.10.5",
+        "0.8.8",
+        "0.9.5"
+      ]
+    },
+    {
+      "name": "ref-cast",
+      "before": [
+        "1.0.27"
+      ],
+      "after": null
+    },
+    {
+      "name": "ref-cast-impl",
+      "before": [
+        "1.0.27"
+      ],
+      "after": null
+    },
+    {
+      "name": "schemars",
+      "before": [
+        "0.8.22",
+        "0.9.0",
+        "1.2.3"
+      ],
+      "after": [
+        "0.8.22"
+      ]
+    },
+    {
+      "name": "serde",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_core",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_json",
+      "before": [
+        "1.0.156"
+      ],
+      "after": [
+        "1.0.157"
+      ]
+    },
+    {
+      "name": "siphasher",
+      "before": [
+        "1.0.4"
+      ],
+      "after": [
+        "1.0.5"
+      ]
+    },
+    {
+      "name": "socket2",
+      "before": [
+        "0.6.5"
+      ],
+      "after": [
+        "0.6.7"
+      ]
+    },
+    {
+      "name": "softbuffer",
+      "before": [
+        "0.4.8"
+      ],
+      "after": null
+    },
+    {
+      "name": "tauri",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.13.1"
+      ]
+    },
+    {
+      "name": "tauri-build",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-codegen",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-macros",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-plugin",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-runtime",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.13.1"
+      ]
+    },
+    {
+      "name": "tauri-runtime-wry",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.14.0"
+      ]
+    },
+    {
+      "name": "tauri-utils",
+      "before": [
+        "2.11.0"
+      ],
+      "after": [
+        "2.11.1"
+      ]
+    },
+    {
+      "name": "tokio",
+      "before": [
+        "1.54.1"
+      ],
+      "after": [
+        "1.54.2"
+      ]
+    },
+    {
+      "name": "tracing-attributes",
+      "before": [
+        "0.1.31"
+      ],
+      "after": [
+        "0.1.32"
+      ]
+    },
+    {
+      "name": "tracing-core",
+      "before": [
+        "0.1.36"
+      ],
+      "after": [
+        "0.1.37"
+      ]
+    },
+    {
+      "name": "unicode-segmentation",
+      "before": [
+        "1.13.3"
+      ],
+      "after": [
+        "1.14.0"
+      ]
+    }
+  ],
+  "samples/story-graph/Cargo.lock": [
+    {
+      "name": "block-buffer",
+      "before": [
+        "0.12.1"
+      ],
+      "after": [
+        "0.12.2"
+      ]
+    },
+    {
+      "name": "bs58",
+      "before": [
+        "0.5.1"
+      ],
+      "after": null
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.13.0"
+      ],
+      "after": [
+        "1.14.0"
+      ]
+    },
+    {
+      "name": "chrono",
+      "before": [
+        "0.4.45"
+      ],
+      "after": [
+        "0.4.46"
+      ]
+    },
+    {
+      "name": "combine",
+      "before": [
+        "4.6.9"
+      ],
+      "after": [
+        "4.6.10"
+      ]
+    },
+    {
+      "name": "cookie",
+      "before": [
+        "0.18.3"
+      ],
+      "after": [
+        "0.18.4"
+      ]
+    },
+    {
+      "name": "cpufeatures",
+      "before": [
+        "0.3.1"
+      ],
+      "after": [
+        "0.3.2"
+      ]
+    },
+    {
+      "name": "find-msvc-tools",
+      "before": [
+        "0.1.17"
+      ],
+      "after": [
+        "0.1.18"
+      ]
+    },
+    {
+      "name": "getrandom",
+      "before": [
+        "0.2.17",
+        "0.3.4",
+        "0.4.3"
+      ],
+      "after": [
+        "0.2.17",
+        "0.3.4",
+        "0.4.4"
+      ]
+    },
+    {
+      "name": "hashbrown",
+      "before": [
+        "0.12.3",
+        "0.15.5",
+        "0.16.1",
+        "0.17.2"
+      ],
+      "after": [
+        "0.15.5",
+        "0.16.1",
+        "0.17.2"
+      ]
+    },
+    {
+      "name": "hybrid-array",
+      "before": [
+        "0.4.15"
+      ],
+      "after": [
+        "0.4.16"
+      ]
+    },
+    {
+      "name": "hyper",
+      "before": [
+        "1.13.0"
+      ],
+      "after": [
+        "1.13.1"
+      ]
+    },
+    {
+      "name": "hyper-util",
+      "before": [
+        "0.1.21"
+      ],
+      "after": [
+        "0.1.22"
+      ]
+    },
+    {
+      "name": "indexmap",
+      "before": [
+        "1.9.3",
+        "2.14.2"
+      ],
+      "after": [
+        "2.15.0"
+      ]
+    },
+    {
+      "name": "jiff",
+      "before": [
+        "0.2.46",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-core",
+      "before": [
+        "0.1.8",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-static",
+      "before": [
+        "0.2.46",
+        "1.1.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-tzdb",
+      "before": [
+        "0.1.10",
+        "1.0.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "jiff-tzdb-platform",
+      "before": [
+        "0.1.3",
+        "1.0.0"
+      ],
+      "after": null
+    },
+    {
+      "name": "mio",
+      "before": [
+        "1.2.5"
+      ],
+      "after": [
+        "1.2.6"
+      ]
+    },
+    {
+      "name": "moxcms",
+      "before": [
+        "0.8.1"
+      ],
+      "after": [
+        "0.8.2"
+      ]
+    },
+    {
+      "name": "pxfm",
+      "before": [
+        "0.1.30"
+      ],
+      "after": [
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "r-efi",
+      "before": [
+        "5.3.0",
+        "6.0.0"
+      ],
+      "after": [
+        "5.3.0",
+        "7.2.0"
+      ]
+    },
+    {
+      "name": "ref-cast",
+      "before": [
+        "1.0.27"
+      ],
+      "after": null
+    },
+    {
+      "name": "ref-cast-impl",
+      "before": [
+        "1.0.27"
+      ],
+      "after": null
+    },
+    {
+      "name": "roxmltree",
+      "before": [
+        "0.20.0",
+        "0.21.2"
+      ],
+      "after": [
+        "0.20.0",
+        "0.21.3"
+      ]
+    },
+    {
+      "name": "rustls",
+      "before": [
+        "0.23.48"
+      ],
+      "after": [
+        "0.23.49"
+      ]
+    },
+    {
+      "name": "schannel",
+      "before": [
+        "0.1.30"
+      ],
+      "after": [
+        "0.1.31"
+      ]
+    },
+    {
+      "name": "schemars",
+      "before": [
+        "0.8.22",
+        "0.9.0",
+        "1.2.3"
+      ],
+      "after": [
+        "0.8.22"
+      ]
+    },
+    {
+      "name": "serde",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_core",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_derive",
+      "before": [
+        "1.0.229"
+      ],
+      "after": [
+        "1.0.230"
+      ]
+    },
+    {
+      "name": "serde_json",
+      "before": [
+        "1.0.156"
+      ],
+      "after": [
+        "1.0.157"
+      ]
+    },
+    {
+      "name": "simd_cesu8",
+      "before": [
+        "1.2.0"
+      ],
+      "after": [
+        "1.2.1"
+      ]
+    },
+    {
+      "name": "siphasher",
+      "before": [
+        "1.0.4"
+      ],
+      "after": [
+        "1.0.5"
+      ]
+    },
+    {
+      "name": "socket2",
+      "before": [
+        "0.6.5"
+      ],
+      "after": [
+        "0.6.7"
+      ]
+    },
+    {
+      "name": "softbuffer",
+      "before": [
+        "0.4.8"
+      ],
+      "after": null
+    },
+    {
+      "name": "tauri",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.13.1"
+      ]
+    },
+    {
+      "name": "tauri-build",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-codegen",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-macros",
+      "before": [
+        "2.8.0"
+      ],
+      "after": [
+        "2.8.1"
+      ]
+    },
+    {
+      "name": "tauri-runtime",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.13.1"
+      ]
+    },
+    {
+      "name": "tauri-runtime-wry",
+      "before": [
+        "2.13.0"
+      ],
+      "after": [
+        "2.14.0"
+      ]
+    },
+    {
+      "name": "tauri-utils",
+      "before": [
+        "2.11.0"
+      ],
+      "after": [
+        "2.11.1"
+      ]
+    },
+    {
+      "name": "tokio",
+      "before": [
+        "1.54.1"
+      ],
+      "after": [
+        "1.54.2"
+      ]
+    },
+    {
+      "name": "tracing-attributes",
+      "before": [
+        "0.1.31"
+      ],
+      "after": [
+        "0.1.32"
+      ]
+    },
+    {
+      "name": "tracing-core",
+      "before": [
+        "0.1.36"
+      ],
+      "after": [
+        "0.1.37"
+      ]
+    },
+    {
+      "name": "unicode-segmentation",
+      "before": [
+        "1.13.3"
+      ],
+      "after": [
+        "1.14.0"
+      ]
+    }
+  ]
+}

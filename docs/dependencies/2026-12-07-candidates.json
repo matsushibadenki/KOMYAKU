@@ -1,0 +1,908 @@
+[
+  {
+    "kind": "npm",
+    "name": "@fontsource-variable/newsreader",
+    "declared": [
+      "^5.3.0"
+    ],
+    "latest": "5.3.1",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "type": "git",
+      "directory": "fonts/variable/newsreader"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@fontsource/ibm-plex-sans",
+    "declared": [
+      "^5.3.0"
+    ],
+    "latest": "5.3.1",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/fontsource/font-files.git",
+      "type": "git",
+      "directory": "fonts/google/ibm-plex-sans"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@tauri-apps/api",
+    "declared": [
+      "^2.13.0"
+    ],
+    "latest": "2.13.0",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/tauri-apps/tauri.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@tauri-apps/plugin-sql",
+    "declared": [
+      "^2.6.0"
+    ],
+    "latest": "2.7.0",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/tauri-apps/plugins-workspace.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "i18next",
+    "declared": [
+      "^27.2.10"
+    ],
+    "latest": "27.2.11",
+    "engines": {
+      "node": ">=22"
+    },
+    "peers": {
+      "typescript": "^5 || ^6 || ^7"
+    },
+    "repository": {
+      "url": "git+https://github.com/i18next/i18next.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "react",
+    "declared": [
+      "^19.3.1"
+    ],
+    "latest": "19.3.1",
+    "engines": {
+      "node": ">=0.10.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/react/react.git",
+      "type": "git",
+      "directory": "packages/react"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "react-dom",
+    "declared": [
+      "^19.3.1"
+    ],
+    "latest": "19.3.1",
+    "engines": null,
+    "peers": {
+      "react": "^19.3.1"
+    },
+    "repository": {
+      "url": "git+https://github.com/react/react.git",
+      "type": "git",
+      "directory": "packages/react-dom"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "react-i18next",
+    "declared": [
+      "^18.0.3"
+    ],
+    "latest": "18.0.3",
+    "engines": {
+      "node": ">=22"
+    },
+    "peers": {
+      "react": ">= 18.0.0",
+      "i18next": ">= 27.0.1",
+      "typescript": "^5 || ^6 || ^7",
+      "@types/react": "*"
+    },
+    "repository": {
+      "url": "git+https://github.com/i18next/react-i18next.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@playwright/test",
+    "declared": [
+      "^1.65.1"
+    ],
+    "latest": "1.65.2",
+    "engines": {
+      "node": ">=20"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/microsoft/playwright.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@tauri-apps/cli",
+    "declared": [
+      "^2.13.0"
+    ],
+    "latest": "2.13.0",
+    "engines": {
+      "node": ">= 10"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/tauri-apps/tauri.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@vitejs/plugin-react",
+    "declared": [
+      "^6.3.0"
+    ],
+    "latest": "6.3.1",
+    "engines": {
+      "node": "^20.19.0 || >=22.12.0"
+    },
+    "peers": {
+      "vite": "^8.0.0",
+      "oxc-transform-react": ">=0.152.0 <0.157.0",
+      "@rolldown/plugin-babel": "^0.1.7 || ^0.2.0 || ^0.3.0",
+      "babel-plugin-react-compiler": "^1.0.0"
+    },
+    "repository": {
+      "url": "git+https://github.com/vitejs/vite-plugin-react.git",
+      "type": "git",
+      "directory": "packages/plugin-react"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "vite",
+    "declared": [
+      "^8.4.0"
+    ],
+    "latest": "8.4.1",
+    "engines": {
+      "node": "^20.19.0 || >=22.12.0"
+    },
+    "peers": {
+      "tsx": "^4.8.1",
+      "jiti": ">=1.21.0",
+      "less": "^4.0.0",
+      "sass": "^1.70.0",
+      "yaml": "^2.4.2",
+      "stylus": ">=0.54.8",
+      "terser": "^5.16.0",
+      "esbuild": "^0.27.0 || ^0.28.0",
+      "sugarss": "^5.0.0",
+      "@types/node": "^20.19.0 || >=22.12.0",
+      "sass-embedded": "^1.70.0",
+      "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+    },
+    "repository": {
+      "url": "git+https://github.com/vitejs/vite.git",
+      "type": "git",
+      "directory": "packages/vite"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "hono",
+    "declared": [
+      "^4.13.23"
+    ],
+    "latest": "4.13.23",
+    "engines": {
+      "node": ">=16.9.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/honojs/hono.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "nodemailer",
+    "declared": [
+      "^10.6.1"
+    ],
+    "latest": "10.6.4",
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/nodemailer/nodemailer.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "sharp",
+    "declared": [
+      "^0.35.6"
+    ],
+    "latest": "0.35.6",
+    "engines": {
+      "node": ">=20.9.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/lovell/sharp.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "uuid",
+    "declared": [
+      "^14.0.3"
+    ],
+    "latest": "14.0.3",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/uuidjs/uuid.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "zod",
+    "declared": [
+      "4.4.3"
+    ],
+    "latest": "4.6.7",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/colinhacks/zod.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-commands",
+    "declared": [
+      "^1.7.2"
+    ],
+    "latest": "1.7.2",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-commands.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-history",
+    "declared": [
+      "^1.5.2"
+    ],
+    "latest": "1.5.3",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-history.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-inputrules",
+    "declared": [
+      "^1.7.0"
+    ],
+    "latest": "1.7.0",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-inputrules.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-keymap",
+    "declared": [
+      "^1.2.3"
+    ],
+    "latest": "1.2.3",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git://github.com/prosemirror/prosemirror-keymap.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-model",
+    "declared": [
+      "^1.25.13"
+    ],
+    "latest": "1.25.13",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-model.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-schema-list",
+    "declared": [
+      "^1.6.1"
+    ],
+    "latest": "1.6.1",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-schema-list.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-state",
+    "declared": [
+      "^1.4.4"
+    ],
+    "latest": "1.4.4",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git://github.com/prosemirror/prosemirror-state.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "prosemirror-view",
+    "declared": [
+      "^1.44.0"
+    ],
+    "latest": "1.44.1",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://code.haverbeke.berlin/prosemirror/prosemirror-view.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "y-prosemirror",
+    "declared": [
+      "^1.3.7"
+    ],
+    "latest": "1.3.7",
+    "engines": {
+      "npm": ">=8.0.0",
+      "node": ">=16.0.0"
+    },
+    "peers": {
+      "yjs": "^13.5.38",
+      "y-protocols": "^1.0.1",
+      "prosemirror-view": "^1.9.10",
+      "prosemirror-model": "^1.7.1",
+      "prosemirror-state": "^1.2.3"
+    },
+    "repository": {
+      "url": "git+https://github.com/yjs/y-prosemirror.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "yjs",
+    "declared": [
+      "^13.6.33"
+    ],
+    "latest": "13.6.33",
+    "engines": {
+      "npm": ">=8.0.0",
+      "node": ">=16.0.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/yjs/yjs.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@xmldom/xmldom",
+    "declared": [
+      "^0.9.12"
+    ],
+    "latest": "0.9.12",
+    "engines": {
+      "node": ">=14.6"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git://github.com/xmldom/xmldom.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "katex",
+    "declared": [
+      "^0.19.1"
+    ],
+    "latest": "0.19.1",
+    "engines": null,
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/KaTeX/KaTeX.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "mermaid",
+    "declared": [
+      "12.4.0"
+    ],
+    "latest": "12.4.1",
+    "engines": {
+      "node": ">=22.12.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/mermaid-js/mermaid.git",
+      "type": "git"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@aws-sdk/client-s3",
+    "declared": [
+      "^3.1180.0"
+    ],
+    "latest": "3.1185.0",
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/aws/aws-sdk-js-v3.git",
+      "type": "git",
+      "directory": "clients/client-s3"
+    }
+  },
+  {
+    "kind": "npm",
+    "name": "@aws-sdk/s3-request-presigner",
+    "declared": [
+      "^3.1180.0"
+    ],
+    "latest": "3.1185.0",
+    "engines": {
+      "node": ">=20.0.0"
+    },
+    "peers": null,
+    "repository": {
+      "url": "git+https://github.com/aws/aws-sdk-js-v3.git",
+      "type": "git",
+      "directory": "packages/s3-request-presigner"
+    }
+  },
+  {
+    "kind": "cargo",
+    "name": "tauri-build",
+    "declared": [
+      "2"
+    ],
+    "latest": "2.8.0",
+    "rust_version": "1.92",
+    "repository": "https://github.com/tauri-apps/tauri"
+  },
+  {
+    "kind": "cargo",
+    "name": "tauri",
+    "declared": [
+      "2",
+      "=2.13.0"
+    ],
+    "latest": "2.13.0",
+    "rust_version": "1.92",
+    "repository": "https://github.com/tauri-apps/tauri"
+  },
+  {
+    "kind": "cargo",
+    "name": "tauri-plugin-sql",
+    "declared": [
+      "2"
+    ],
+    "latest": "2.7.0",
+    "rust_version": "1.94",
+    "repository": "https://github.com/tauri-apps/plugins-workspace"
+  },
+  {
+    "kind": "cargo",
+    "name": "serde",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.0.229",
+    "rust_version": "1.56",
+    "repository": "https://github.com/serde-rs/serde"
+  },
+  {
+    "kind": "cargo",
+    "name": "serde_json",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.0.156",
+    "rust_version": "1.71",
+    "repository": "https://github.com/serde-rs/json"
+  },
+  {
+    "kind": "cargo",
+    "name": "sqlx",
+    "declared": [
+      "0.8"
+    ],
+    "latest": "0.9.1",
+    "rust_version": "1.94.0",
+    "repository": "https://github.com/launchbadge/sqlx"
+  },
+  {
+    "kind": "cargo",
+    "name": "keyring",
+    "declared": [
+      "4.1.6"
+    ],
+    "latest": "4.2.0",
+    "rust_version": "1.88.0",
+    "repository": "https://github.com/open-source-cooperative/keyring-rs"
+  },
+  {
+    "kind": "cargo",
+    "name": "image",
+    "declared": [
+      "0.25.10",
+      "=0.25.10"
+    ],
+    "latest": "0.25.10",
+    "rust_version": "1.88.0",
+    "repository": "https://github.com/image-rs/image"
+  },
+  {
+    "kind": "cargo",
+    "name": "sha2",
+    "declared": [
+      "0.10",
+      "0.11.0"
+    ],
+    "latest": "0.11.3",
+    "rust_version": "1.88",
+    "repository": "https://github.com/RustCrypto/hashes"
+  },
+  {
+    "kind": "cargo",
+    "name": "tokio",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.54.1",
+    "rust_version": "1.85",
+    "repository": "https://github.com/tokio-rs/tokio"
+  },
+  {
+    "kind": "cargo",
+    "name": "encoding_rs",
+    "declared": [
+      "=0.8.44"
+    ],
+    "latest": "0.8.44",
+    "rust_version": "1.88",
+    "repository": "https://github.com/hsivonen/encoding_rs"
+  },
+  {
+    "kind": "cargo",
+    "name": "tauri-runtime-wry",
+    "declared": [
+      "=2.13.0"
+    ],
+    "latest": "2.13.0",
+    "rust_version": "1.92",
+    "repository": "https://github.com/tauri-apps/tauri"
+  },
+  {
+    "kind": "cargo",
+    "name": "pollster",
+    "declared": [
+      "1.0.3"
+    ],
+    "latest": "1.0.3",
+    "rust_version": "1.69",
+    "repository": "https://github.com/zesterer/pollster"
+  },
+  {
+    "kind": "cargo",
+    "name": "flate2",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.1.11",
+    "rust_version": "1.67.0",
+    "repository": "https://github.com/rust-lang/flate2-rs"
+  },
+  {
+    "kind": "cargo",
+    "name": "futures",
+    "declared": [
+      "0.3"
+    ],
+    "latest": "0.3.34",
+    "rust_version": "1.71",
+    "repository": "https://github.com/rust-lang/futures-rs"
+  },
+  {
+    "kind": "cargo",
+    "name": "reqwest",
+    "declared": [
+      "0.13.5"
+    ],
+    "latest": "0.13.5",
+    "rust_version": "1.85.0",
+    "repository": "https://github.com/seanmonstar/reqwest"
+  },
+  {
+    "kind": "cargo",
+    "name": "base64",
+    "declared": [
+      "0.23.1"
+    ],
+    "latest": "0.23.1",
+    "rust_version": "1.71.0",
+    "repository": "https://github.com/marshallpierce/rust-base64"
+  },
+  {
+    "kind": "cargo",
+    "name": "ring",
+    "declared": [
+      "0.17"
+    ],
+    "latest": "0.17.14",
+    "rust_version": "1.66.0",
+    "repository": "https://github.com/briansmith/ring"
+  },
+  {
+    "kind": "cargo",
+    "name": "rustls",
+    "declared": [
+      "0.23"
+    ],
+    "latest": "0.23.48",
+    "rust_version": "1.71",
+    "repository": "https://github.com/rustls/rustls"
+  },
+  {
+    "kind": "cargo",
+    "name": "webpki-roots",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.0.12",
+    "rust_version": "1.71",
+    "repository": "https://github.com/rustls/webpki-roots"
+  },
+  {
+    "kind": "cargo",
+    "name": "rfd",
+    "declared": [
+      "=0.16.0"
+    ],
+    "latest": "0.18.0",
+    "rust_version": "1.92",
+    "repository": "https://github.com/PolyMeilex/rfd"
+  },
+  {
+    "kind": "cargo",
+    "name": "svg2pdf",
+    "declared": [
+      "=0.13.0"
+    ],
+    "latest": "0.13.0",
+    "rust_version": null,
+    "repository": "https://github.com/typst/svg2pdf"
+  },
+  {
+    "kind": "cargo",
+    "name": "pdf-writer",
+    "declared": [
+      "=0.12.1"
+    ],
+    "latest": "0.15.0",
+    "rust_version": null,
+    "repository": "https://github.com/typst/pdf-writer"
+  },
+  {
+    "kind": "cargo",
+    "name": "unicode-segmentation",
+    "declared": [
+      "=1.13.3"
+    ],
+    "latest": "1.13.3",
+    "rust_version": "1.85.0",
+    "repository": "https://github.com/unicode-rs/unicode-segmentation"
+  },
+  {
+    "kind": "cargo",
+    "name": "rustybuzz",
+    "declared": [
+      "=0.20.1"
+    ],
+    "latest": "0.20.1",
+    "rust_version": null,
+    "repository": "https://github.com/harfbuzz/rustybuzz"
+  },
+  {
+    "kind": "cargo",
+    "name": "unicode-vo",
+    "declared": [
+      "=0.1.0"
+    ],
+    "latest": "0.1.0",
+    "rust_version": null,
+    "repository": "https://github.com/RazrFalcon/unicode-vo"
+  },
+  {
+    "kind": "cargo",
+    "name": "tempfile",
+    "declared": [
+      "3"
+    ],
+    "latest": "3.27.0",
+    "rust_version": "1.63",
+    "repository": "https://github.com/Stebalien/tempfile"
+  },
+  {
+    "kind": "cargo",
+    "name": "lopdf",
+    "declared": [
+      "=0.47.0"
+    ],
+    "latest": "0.48.0",
+    "rust_version": "1.88",
+    "repository": "https://github.com/J-F-Liu/lopdf.git"
+  },
+  {
+    "kind": "cargo",
+    "name": "objc2",
+    "declared": [
+      "=0.6.5"
+    ],
+    "latest": "0.6.5",
+    "rust_version": "1.71",
+    "repository": "https://github.com/madsmtm/objc2"
+  },
+  {
+    "kind": "cargo",
+    "name": "objc2-app-kit",
+    "declared": [
+      "=0.3.2"
+    ],
+    "latest": "0.3.2",
+    "rust_version": "1.71",
+    "repository": "https://github.com/madsmtm/objc2"
+  },
+  {
+    "kind": "cargo",
+    "name": "objc2-foundation",
+    "declared": [
+      "=0.3.2"
+    ],
+    "latest": "0.3.2",
+    "rust_version": "1.71",
+    "repository": "https://github.com/madsmtm/objc2"
+  },
+  {
+    "kind": "cargo",
+    "name": "raw-window-handle",
+    "declared": [
+      "=0.6.2"
+    ],
+    "latest": "0.6.2",
+    "rust_version": "1.64",
+    "repository": "https://github.com/rust-windowing/raw-window-handle"
+  },
+  {
+    "kind": "cargo",
+    "name": "wgpu",
+    "declared": [
+      "27.0.1"
+    ],
+    "latest": "31.0.1",
+    "rust_version": "1.87.0",
+    "repository": "https://github.com/gfx-rs/wgpu"
+  },
+  {
+    "kind": "cargo",
+    "name": "bytemuck",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.25.2",
+    "rust_version": null,
+    "repository": "https://github.com/Lokathor/bytemuck"
+  },
+  {
+    "kind": "cargo",
+    "name": "cosmic-text",
+    "declared": [
+      "=0.19.0"
+    ],
+    "latest": "0.19.0",
+    "rust_version": "1.89",
+    "repository": "https://github.com/pop-os/cosmic-text"
+  },
+  {
+    "kind": "cargo",
+    "name": "thiserror",
+    "declared": [
+      "2"
+    ],
+    "latest": "2.0.21",
+    "rust_version": "1.77",
+    "repository": "https://github.com/dtolnay/thiserror"
+  },
+  {
+    "kind": "cargo",
+    "name": "uuid",
+    "declared": [
+      "1"
+    ],
+    "latest": "1.29.3",
+    "rust_version": "1.89.0",
+    "repository": "https://github.com/uuid-rs/uuid"
+  },
+  {
+    "kind": "cargo",
+    "name": "chrono",
+    "declared": [
+      "0.4"
+    ],
+    "latest": "0.4.45",
+    "rust_version": "1.62.0",
+    "repository": "https://github.com/chronotope/chrono"
+  }
+]

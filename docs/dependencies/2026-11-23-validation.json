@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-23",
+  "timezone": "Asia/Tokyo",
+  "baseline_commit": "184400c159f62ca1e3a81875540acddd01fc120e",
+  "bun_test": {
+    "passed": 686,
+    "skipped": 25,
+    "failed": 0
+  },
+  "bun_check": "passed",
+  "bun_build": "passed",
+  "project_pinned_bun": {
+    "version": "1.4.0",
+    "integrity": "official npm SHA-512 verified",
+    "tests_passed": 686,
+    "skipped": 25,
+    "failed": 0,
+    "check": "passed",
+    "build": "passed",
+    "sample_build": "passed",
+    "sample_js_passed": 73
+  },
+  "desktop_cargo_check": "passed",
+  "desktop_cargo_test": {
+    "passed": 89,
+    "failed": 0,
+    "ignored": 1
+  },
+  "story_graph": {
+    "build": "passed",
+    "js_passed": 73,
+    "rust_passed": 230,
+    "rust_failed": 0,
+    "rust_ignored": 21,
+    "tls_tests_passed": 6
+  },
+  "native_gpu": {
+    "passed": 3,
+    "failed": 0,
+    "includes_cjk_at_1x_and_2x": true
+  },
+  "chrome_e2e": {
+    "passed": 60,
+    "failed": 0,
+    "port": 1442,
+    "final_plugin_version": "6.3.0"
+  },
+  "acl_boundary": {
+    "passed": 10,
+    "failed": 0,
+    "generated_manifest_diff": []
+  },
+  "prereleases": {
+    "npm": [],
+    "desktop_cargo": [],
+    "story_cargo": [],
+    "stable_build_metadata_allowed": true
+  },
+  "selected_vite": "8.3.6",
+  "selected_react_plugin": "6.3.0",
+  "application": {
+    "original_source_guard": "passed",
+    "local_symbio_guard": "passed",
+    "changed_files": [
+      "apps/desktop/package.json",
+      "apps/desktop/src-tauri/Cargo.lock",
+      "apps/server/package.json",
+      "bun.lock",
+      "packages/editor-core/package.json",
+      "packages/i18n/package.json",
+      "packages/storage-core/package.json",
+      "samples/story-graph/Cargo.lock",
+      "samples/story-graph/src-tauri/Cargo.toml",
+      "samples/story-graph/vendor/unge/README.md",
+      "samples/story-graph/vendor/unge/crates/unge-render/Cargo.toml"
+    ],
+    "new_records": [
+      "docs/dependencies/2026-11-23-candidates.json",
+      "docs/dependencies/2026-11-23-stable-update.md",
+      "docs/dependencies/2026-11-23-lock-changes.json",
+      "docs/dependencies/2026-11-23-validation.json",
+      "docs/dependencies/2026-11-23-vite-probe.json"
+    ],
+    "post_install": {
+      "frozen_install": "passed",
+      "bun_passed": 686,
+      "bun_skipped": 25,
+      "bun_failed": 0
+    },
+    "post_apply_source_guard": "passed; unchanged non-dependency sources and tested dependency files verified"
+  },
+  "system_toolchain_changed": false,
+  "push_or_deploy": false,
+  "diff_check": "passed"
+}

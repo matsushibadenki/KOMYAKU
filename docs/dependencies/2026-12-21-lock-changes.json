@@ -1,0 +1,2014 @@
+{
+  "bun.lock": [
+    {
+      "name": "@antfu/install-pkg",
+      "before": [
+        "1.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@aws-sdk/checksums",
+      "before": [
+        "3.1002.9"
+      ],
+      "after": [
+        "3.1003.0"
+      ]
+    },
+    {
+      "name": "@aws-sdk/client-s3",
+      "before": [
+        "3.1189.0"
+      ],
+      "after": [
+        "3.1194.0"
+      ]
+    },
+    {
+      "name": "@aws-sdk/core",
+      "before": [
+        "3.981.4"
+      ],
+      "after": [
+        "3.982.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-env",
+      "before": [
+        "3.972.88"
+      ],
+      "after": [
+        "3.972.91"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-http",
+      "before": [
+        "3.972.91"
+      ],
+      "after": [
+        "3.973.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-ini",
+      "before": [
+        "3.973.35"
+      ],
+      "after": [
+        "3.974.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-login",
+      "before": [
+        "3.972.96"
+      ],
+      "after": [
+        "3.973.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-node",
+      "before": [
+        "3.972.102"
+      ],
+      "after": [
+        "3.973.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-process",
+      "before": [
+        "3.972.88"
+      ],
+      "after": [
+        "3.972.91"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-sso",
+      "before": [
+        "3.973.32"
+      ],
+      "after": [
+        "3.974.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/credential-provider-web-identity",
+      "before": [
+        "3.972.94"
+      ],
+      "after": [
+        "3.973.2"
+      ]
+    },
+    {
+      "name": "@aws-sdk/middleware-sdk-s3",
+      "before": [
+        "3.972.95"
+      ],
+      "after": [
+        "3.972.98"
+      ]
+    },
+    {
+      "name": "@aws-sdk/nested-clients",
+      "before": [
+        "3.998.7"
+      ],
+      "after": [
+        "3.998.10"
+      ]
+    },
+    {
+      "name": "@aws-sdk/s3-request-presigner",
+      "before": [
+        "3.1189.0"
+      ],
+      "after": [
+        "3.1194.0"
+      ]
+    },
+    {
+      "name": "@aws-sdk/token-providers",
+      "before": [
+        "3.1188.0"
+      ],
+      "after": [
+        "3.1194.0"
+      ]
+    },
+    {
+      "name": "@braintree/sanitize-url",
+      "before": [
+        "7.1.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "@chevrotain/cst-dts-gen",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@chevrotain/gast",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@chevrotain/regexp-to-ast",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@chevrotain/types",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@chevrotain/utils",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@hono/bun",
+      "before": [
+        "1.0.1"
+      ],
+      "after": [
+        "1.0.2"
+      ]
+    },
+    {
+      "name": "@iconify/types",
+      "before": [
+        "2.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@iconify/utils",
+      "before": [
+        "3.1.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@mermaid-js/core",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-agentflow",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-architecture",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-block",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-c4",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-class",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-cynefin",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-er",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-eventmodeling",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-flowchart",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-gantt",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-gitgraph",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-info",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-ishikawa",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-journey",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-json",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-kanban",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-mindmap",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-packet",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-pie",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-quadrant",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-radar",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-railroad",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-requirement",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-sankey",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-sequence",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-state",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-timeline",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-treemap",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-treeview",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-usecase",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-venn",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-wardley",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-xychart",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/diagram-zenuml",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/mermaid-base",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@mermaid-js/parser",
+      "before": [
+        "2.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "@mermaid-js/shared",
+      "before": [],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "@oxc-project/types",
+      "before": [
+        "0.161.0"
+      ],
+      "after": [
+        "0.163.0"
+      ]
+    },
+    {
+      "name": "@playwright/test",
+      "before": [
+        "1.66.0"
+      ],
+      "after": [
+        "1.66.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-android-arm-eabi",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-android-arm64",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-darwin-arm64",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-darwin-x64",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-freebsd-x64",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-musl",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-openharmony-arm64",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-wasm32-wasi",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "@smithy/core",
+      "before": [
+        "3.42.0"
+      ],
+      "after": [
+        "3.43.3"
+      ]
+    },
+    {
+      "name": "@smithy/credential-provider-imds/@smithy/core",
+      "before": [],
+      "after": [
+        "3.42.0"
+      ]
+    },
+    {
+      "name": "@smithy/signature-v4/@smithy/core",
+      "before": [],
+      "after": [
+        "3.42.0"
+      ]
+    },
+    {
+      "name": "@types/d3",
+      "before": [
+        "7.4.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-array",
+      "before": [
+        "3.2.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-axis",
+      "before": [
+        "3.0.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-brush",
+      "before": [
+        "3.0.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-chord",
+      "before": [
+        "3.0.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-color",
+      "before": [
+        "3.1.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-contour",
+      "before": [
+        "3.0.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-delaunay",
+      "before": [
+        "6.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-dispatch",
+      "before": [
+        "3.0.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-drag",
+      "before": [
+        "3.0.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-dsv",
+      "before": [
+        "3.0.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-ease",
+      "before": [
+        "3.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-fetch",
+      "before": [
+        "3.0.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-force",
+      "before": [
+        "3.0.10"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-format",
+      "before": [
+        "3.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-geo",
+      "before": [
+        "3.1.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-hierarchy",
+      "before": [
+        "3.1.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-interpolate",
+      "before": [
+        "3.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-path",
+      "before": [
+        "3.1.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-polygon",
+      "before": [
+        "3.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-quadtree",
+      "before": [
+        "3.0.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-random",
+      "before": [
+        "3.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-scale",
+      "before": [
+        "4.0.9"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-scale-chromatic",
+      "before": [
+        "3.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-selection",
+      "before": [
+        "3.0.11"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-shape",
+      "before": [
+        "3.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-time",
+      "before": [
+        "3.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-time-format",
+      "before": [
+        "4.0.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-timer",
+      "before": [
+        "3.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-transition",
+      "before": [
+        "3.0.9"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/d3-zoom",
+      "before": [
+        "3.0.8"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/geojson",
+      "before": [
+        "7946.0.16"
+      ],
+      "after": []
+    },
+    {
+      "name": "@types/trusted-types",
+      "before": [
+        "2.0.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "@upsetjs/venn.js",
+      "before": [
+        "2.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "chevrotain",
+      "before": [
+        "13.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "cose-base",
+      "before": [
+        "1.0.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "cytoscape",
+      "before": [
+        "3.34.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "cytoscape-cose-bilkent",
+      "before": [
+        "4.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "cytoscape-fcose",
+      "before": [
+        "2.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "cytoscape-fcose/cose-base",
+      "before": [
+        "2.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "cytoscape-fcose/cose-base/layout-base",
+      "before": [
+        "2.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3",
+      "before": [
+        "7.9.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-array",
+      "before": [
+        "3.2.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-axis",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-brush",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-chord",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-color",
+      "before": [
+        "3.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-contour",
+      "before": [
+        "4.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-delaunay",
+      "before": [
+        "6.0.4"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-dispatch",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-drag",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-dsv",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-dsv/commander",
+      "before": [
+        "7.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-ease",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-fetch",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-force",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-format",
+      "before": [
+        "3.1.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-geo",
+      "before": [
+        "3.1.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-hierarchy",
+      "before": [
+        "3.1.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-interpolate",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-path",
+      "before": [
+        "3.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-polygon",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-quadtree",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-random",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-sankey",
+      "before": [
+        "0.12.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-sankey/d3-array",
+      "before": [
+        "2.12.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-sankey/d3-array/internmap",
+      "before": [
+        "1.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-sankey/d3-shape",
+      "before": [
+        "1.3.7"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-sankey/d3-shape/d3-path",
+      "before": [
+        "1.0.9"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-scale",
+      "before": [
+        "4.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-scale-chromatic",
+      "before": [
+        "3.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-selection",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-shape",
+      "before": [
+        "3.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-time",
+      "before": [
+        "3.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-time-format",
+      "before": [
+        "4.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-timer",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-transition",
+      "before": [
+        "3.0.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "d3-zoom",
+      "before": [
+        "3.0.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "dagre-d3-es",
+      "before": [
+        "7.0.14"
+      ],
+      "after": []
+    },
+    {
+      "name": "dayjs",
+      "before": [
+        "1.11.23"
+      ],
+      "after": []
+    },
+    {
+      "name": "delaunator",
+      "before": [
+        "5.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "dompurify",
+      "before": [
+        "3.4.17"
+      ],
+      "after": []
+    },
+    {
+      "name": "elkjs",
+      "before": [
+        "0.12.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "es-toolkit",
+      "before": [
+        "1.52.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "hachure-fill",
+      "before": [
+        "0.5.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "hono",
+      "before": [
+        "5.0.2"
+      ],
+      "after": [
+        "5.0.3"
+      ]
+    },
+    {
+      "name": "i18next",
+      "before": [
+        "27.2.12"
+      ],
+      "after": [
+        "27.2.16"
+      ]
+    },
+    {
+      "name": "iconv-lite",
+      "before": [
+        "0.6.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "import-meta-resolve",
+      "before": [
+        "4.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "internmap",
+      "before": [
+        "2.0.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "khroma",
+      "before": [
+        "2.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "layout-base",
+      "before": [
+        "1.0.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "lodash-es",
+      "before": [
+        "4.18.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "marked",
+      "before": [
+        "16.4.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "mermaid",
+      "before": [
+        "12.4.1"
+      ],
+      "after": [
+        "13.0.0"
+      ]
+    },
+    {
+      "name": "mermaid/katex",
+      "before": [
+        "0.18.11"
+      ],
+      "after": []
+    },
+    {
+      "name": "nodemailer",
+      "before": [
+        "10.6.7"
+      ],
+      "after": [
+        "10.6.8"
+      ]
+    },
+    {
+      "name": "package-manager-detector",
+      "before": [
+        "1.8.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "path-data-parser",
+      "before": [
+        "0.1.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "playwright",
+      "before": [
+        "1.66.0"
+      ],
+      "after": [
+        "1.66.1"
+      ]
+    },
+    {
+      "name": "playwright-core",
+      "before": [
+        "1.66.0"
+      ],
+      "after": [
+        "1.66.1"
+      ]
+    },
+    {
+      "name": "points-on-curve",
+      "before": [
+        "0.2.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "points-on-path",
+      "before": [
+        "0.2.1"
+      ],
+      "after": []
+    },
+    {
+      "name": "postcss",
+      "before": [
+        "8.5.34"
+      ],
+      "after": [
+        "8.5.35"
+      ]
+    },
+    {
+      "name": "prosemirror-view",
+      "before": [
+        "1.44.3"
+      ],
+      "after": [
+        "1.44.4"
+      ]
+    },
+    {
+      "name": "prosemirror-view/prosemirror-transform",
+      "before": [],
+      "after": [
+        "1.13.0"
+      ]
+    },
+    {
+      "name": "react-i18next",
+      "before": [
+        "18.0.3"
+      ],
+      "after": [
+        "18.0.4"
+      ]
+    },
+    {
+      "name": "robust-predicates",
+      "before": [
+        "3.0.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "rolldown",
+      "before": [
+        "1.4.0"
+      ],
+      "after": [
+        "1.5.1"
+      ]
+    },
+    {
+      "name": "roughjs",
+      "before": [
+        "4.6.6"
+      ],
+      "after": []
+    },
+    {
+      "name": "rw",
+      "before": [
+        "1.3.3"
+      ],
+      "after": []
+    },
+    {
+      "name": "safer-buffer",
+      "before": [
+        "2.1.2"
+      ],
+      "after": []
+    },
+    {
+      "name": "stylis",
+      "before": [
+        "4.4.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "tinyexec",
+      "before": [
+        "1.3.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "ts-dedent",
+      "before": [
+        "2.3.0"
+      ],
+      "after": []
+    },
+    {
+      "name": "vite",
+      "before": [
+        "8.4.2"
+      ],
+      "after": [
+        "8.4.4"
+      ]
+    }
+  ],
+  "apps/desktop/src-tauri/Cargo.lock": [
+    {
+      "name": "async-io",
+      "before": [
+        "2.6.0"
+      ],
+      "after": [
+        "2.7.0"
+      ]
+    },
+    {
+      "name": "autocfg",
+      "before": [
+        "1.5.1"
+      ],
+      "after": [
+        "1.5.2"
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "before": [
+        "0.10.4",
+        "0.12.2"
+      ],
+      "after": [
+        "0.10.4",
+        "0.12.3"
+      ]
+    },
+    {
+      "name": "brotli",
+      "before": [
+        "9.1.5"
+      ],
+      "after": [
+        "9.1.6"
+      ]
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.14.0"
+      ],
+      "after": [
+        "1.15.0"
+      ]
+    },
+    {
+      "name": "ctor",
+      "before": [
+        "1.0.14"
+      ],
+      "after": [
+        "1.0.15"
+      ]
+    },
+    {
+      "name": "dom_query",
+      "before": [
+        "0.30.0"
+      ],
+      "after": [
+        "0.30.1"
+      ]
+    },
+    {
+      "name": "erased-serde",
+      "before": [
+        "0.4.11"
+      ],
+      "after": [
+        "0.4.12"
+      ]
+    },
+    {
+      "name": "field-offset",
+      "before": [
+        "0.3.6"
+      ],
+      "after": [
+        "0.3.7"
+      ]
+    },
+    {
+      "name": "libc",
+      "before": [
+        "0.2.191"
+      ],
+      "after": [
+        "0.2.192"
+      ]
+    },
+    {
+      "name": "link-section",
+      "before": [
+        "0.19.4"
+      ],
+      "after": [
+        "0.19.5"
+      ]
+    },
+    {
+      "name": "muda",
+      "before": [
+        "0.22.2"
+      ],
+      "after": [
+        "0.22.3"
+      ]
+    },
+    {
+      "name": "ordered-stream",
+      "before": [
+        "0.2.0"
+      ],
+      "after": [
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "plist",
+      "before": [
+        "1.10.5"
+      ],
+      "after": [
+        "1.11.0"
+      ]
+    },
+    {
+      "name": "pxfm",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.2.2"
+      ]
+    },
+    {
+      "name": "rustc-hash",
+      "before": [
+        "2.1.4"
+      ],
+      "after": [
+        "2.1.5"
+      ]
+    },
+    {
+      "name": "smallvec",
+      "before": [
+        "1.16.6"
+      ],
+      "after": [
+        "1.16.7"
+      ]
+    },
+    {
+      "name": "tokio",
+      "before": [
+        "1.54.2"
+      ],
+      "after": [
+        "1.55.0"
+      ]
+    },
+    {
+      "name": "toml_edit",
+      "before": [
+        "0.25.21+spec-1.1.0"
+      ],
+      "after": [
+        "0.25.22+spec-1.1.0"
+      ]
+    },
+    {
+      "name": "tracing",
+      "before": [
+        "0.1.44"
+      ],
+      "after": [
+        "0.1.45"
+      ]
+    },
+    {
+      "name": "version-compare",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.2.2"
+      ]
+    },
+    {
+      "name": "zlib-rs",
+      "before": [
+        "0.6.9"
+      ],
+      "after": [
+        "0.6.10"
+      ]
+    }
+  ],
+  "samples/story-graph/Cargo.lock": [
+    {
+      "name": "async-io",
+      "before": [
+        "2.6.0"
+      ],
+      "after": [
+        "2.7.0"
+      ]
+    },
+    {
+      "name": "autocfg",
+      "before": [
+        "1.5.1"
+      ],
+      "after": [
+        "1.5.2"
+      ]
+    },
+    {
+      "name": "block-buffer",
+      "before": [
+        "0.12.2"
+      ],
+      "after": [
+        "0.12.3"
+      ]
+    },
+    {
+      "name": "brotli",
+      "before": [
+        "9.1.5"
+      ],
+      "after": [
+        "9.1.6"
+      ]
+    },
+    {
+      "name": "cc",
+      "before": [
+        "1.14.0"
+      ],
+      "after": [
+        "1.15.0"
+      ]
+    },
+    {
+      "name": "ctor",
+      "before": [
+        "1.0.14"
+      ],
+      "after": [
+        "1.0.15"
+      ]
+    },
+    {
+      "name": "dom_query",
+      "before": [
+        "0.30.0"
+      ],
+      "after": [
+        "0.30.1"
+      ]
+    },
+    {
+      "name": "erased-serde",
+      "before": [
+        "0.4.11"
+      ],
+      "after": [
+        "0.4.12"
+      ]
+    },
+    {
+      "name": "field-offset",
+      "before": [
+        "0.3.6"
+      ],
+      "after": [
+        "0.3.7"
+      ]
+    },
+    {
+      "name": "hyper-rustls",
+      "before": [
+        "0.27.10"
+      ],
+      "after": [
+        "0.27.11"
+      ]
+    },
+    {
+      "name": "jni",
+      "before": [
+        "0.21.1",
+        "0.22.4"
+      ],
+      "after": [
+        "0.21.1",
+        "0.22.5"
+      ]
+    },
+    {
+      "name": "jni-macros",
+      "before": [
+        "0.22.4"
+      ],
+      "after": [
+        "0.22.5"
+      ]
+    },
+    {
+      "name": "kurbo",
+      "before": [
+        "0.11.3",
+        "0.13.1"
+      ],
+      "after": [
+        "0.11.3",
+        "0.13.2"
+      ]
+    },
+    {
+      "name": "libc",
+      "before": [
+        "0.2.191"
+      ],
+      "after": [
+        "0.2.192"
+      ]
+    },
+    {
+      "name": "link-section",
+      "before": [
+        "0.19.4"
+      ],
+      "after": [
+        "0.19.5"
+      ]
+    },
+    {
+      "name": "muda",
+      "before": [
+        "0.22.2"
+      ],
+      "after": [
+        "0.22.3"
+      ]
+    },
+    {
+      "name": "ordered-stream",
+      "before": [
+        "0.2.0"
+      ],
+      "after": [
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "plist",
+      "before": [
+        "1.10.5"
+      ],
+      "after": [
+        "1.11.0"
+      ]
+    },
+    {
+      "name": "pxfm",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.2.2"
+      ]
+    },
+    {
+      "name": "rangemap",
+      "before": [
+        "1.9.0"
+      ],
+      "after": [
+        "1.10.0"
+      ]
+    },
+    {
+      "name": "read-fonts",
+      "before": [
+        "0.37.0",
+        "0.39.2",
+        "0.41.0"
+      ],
+      "after": [
+        "0.37.0",
+        "0.39.2",
+        "0.47.0"
+      ]
+    },
+    {
+      "name": "rustc-hash",
+      "before": [
+        "1.1.0",
+        "2.1.4"
+      ],
+      "after": [
+        "1.1.0",
+        "2.1.5"
+      ]
+    },
+    {
+      "name": "skrifa",
+      "before": [
+        "0.40.0",
+        "0.42.1",
+        "0.44.0"
+      ],
+      "after": [
+        "0.40.0",
+        "0.42.1",
+        "0.50.0"
+      ]
+    },
+    {
+      "name": "smallvec",
+      "before": [
+        "1.16.6"
+      ],
+      "after": [
+        "1.16.7"
+      ]
+    },
+    {
+      "name": "swash",
+      "before": [
+        "0.2.10"
+      ],
+      "after": [
+        "0.2.11"
+      ]
+    },
+    {
+      "name": "tokio",
+      "before": [
+        "1.54.2"
+      ],
+      "after": [
+        "1.55.0"
+      ]
+    },
+    {
+      "name": "toml_edit",
+      "before": [
+        "0.25.21+spec-1.1.0"
+      ],
+      "after": [
+        "0.25.22+spec-1.1.0"
+      ]
+    },
+    {
+      "name": "tracing",
+      "before": [
+        "0.1.44"
+      ],
+      "after": [
+        "0.1.45"
+      ]
+    },
+    {
+      "name": "version-compare",
+      "before": [
+        "0.2.1"
+      ],
+      "after": [
+        "0.2.2"
+      ]
+    },
+    {
+      "name": "windows-link",
+      "before": [
+        "0.101.0",
+        "0.2.1"
+      ],
+      "after": [
+        "0.100.0",
+        "0.101.0",
+        "0.2.1"
+      ]
+    },
+    {
+      "name": "zlib-rs",
+      "before": [
+        "0.6.9"
+      ],
+      "after": [
+        "0.6.10"
+      ]
+    },
+    {
+      "name": "zune-core",
+      "before": [
+        "0.5.4"
+      ],
+      "after": [
+        "0.5.5"
+      ]
+    },
+    {
+      "name": "zune-jpeg",
+      "before": [
+        "0.5.15"
+      ],
+      "after": [
+        "0.5.17"
+      ]
+    }
+  ]
+}

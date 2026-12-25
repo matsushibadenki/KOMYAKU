@@ -54,7 +54,11 @@ impl From<serde_json::Error> for AcxError {
 pub type Result<T> = std::result::Result<T, AcxError>;
 /// The wire profile hashes these exact UTF-8 bytes, not a client reserialization.
 pub fn hash_bytes(bytes: &[u8]) -> String {
-    format!("sha256:{:x}", Sha256::digest(bytes))
+    let hex: String = Sha256::digest(bytes)
+        .iter()
+        .map(|byte| format!("{byte:02x}"))
+        .collect();
+    format!("sha256:{hex}")
 }
 pub fn hash_json(value: &impl Serialize) -> Result<String> {
     Ok(hash_bytes(&serde_json::to_vec(value)?))

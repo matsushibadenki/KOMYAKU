@@ -3254,10 +3254,10 @@ mod tests {
                 "00000000-0000-4000-8000-000000000077",
             );
             // Fail progressively later writes, including the final replay receipt.
-            sqlx::raw_sql(&format!(
+            sqlx::raw_sql(sqlx::AssertSqlSafe(format!(
                 "CREATE TRIGGER fail_archive_write BEFORE INSERT ON {table}
                  BEGIN SELECT RAISE(ABORT, 'injected archive failure'); END;"
-            )).execute(&pool).await.unwrap();
+            ))).execute(&pool).await.unwrap();
             assert_eq!(import_local_archive_transaction(&pool, &archive).await,
                 Err("local_archive_storage_failure"), "failure at {table}");
             let state: (i64, i64, i64, i64, i64) = sqlx::query_as(
@@ -3474,8 +3474,8 @@ mod tests {
                 Some(first_id.into()), "restore");
             restore.version.restored_from_version_id = Some(first_id.into());
             restore.restore_draft_revision = Some(3);
-            sqlx::raw_sql(&format!("CREATE TRIGGER fail_restore {failure}
-                BEGIN SELECT RAISE(ABORT, 'injected restore failure'); END;"))
+            sqlx::raw_sql(sqlx::AssertSqlSafe(format!("CREATE TRIGGER fail_restore {failure}
+                BEGIN SELECT RAISE(ABORT, 'injected restore failure'); END;")))
                 .execute(&pool).await.unwrap();
             assert_eq!(save_local_version_transaction(&pool, &restore).await,
                 Err("local_version_storage_failure"));

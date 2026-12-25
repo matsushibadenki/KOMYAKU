@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07 JST",
+  "environment": {
+    "bun": "1.4.4",
+    "node": "26.13.0",
+    "rust": "1.99.1",
+    "project_pinned_bun": "1.4.0",
+    "declared_desktop_rust_minimum": "1.94"
+  },
+  "rust_commands": {
+    "rust-check": 0,
+    "rust-test": 0,
+    "story-check": 0,
+    "gpu": 0
+  },
+  "pinned_bun_commands": {
+    "install": 0,
+    "test": 0,
+    "check": 0,
+    "build": 0,
+    "story-build": 0,
+    "story-test": 0
+  },
+  "bun": {
+    "test_passed": 686,
+    "test_skipped": 25,
+    "test_failed": 0,
+    "check": 0,
+    "build": 0
+  },
+  "desktop_rust": {
+    "passed": 89,
+    "failed": 0,
+    "ignored": 1
+  },
+  "story_graph": {
+    "js_passed": 73,
+    "rust_passed": 231,
+    "rust_failed": 0,
+    "rust_ignored": 21
+  },
+  "explicit_gpu": {
+    "passed": 3,
+    "failed": 0
+  },
+  "chrome_e2e": {
+    "passed": 60,
+    "port": 1442
+  },
+  "renderer_acl": {
+    "boundary_tests_passed": 10,
+    "generated_manifest_semantically_unchanged": true
+  },
+  "prerelease_packages": 0,
+  "resolved_failures": [
+    "SQLx SqlSafeStr rejected dynamic SQL. Audited constant identifiers and fixed fixtures, then adapted with AssertSqlSafe.",
+    "sha2 digest-wide LowerHex no longer implemented. Replaced with explicit two-digit byte encoding; independent known vectors pass."
+  ],
+  "pending": [
+    "25 PostgreSQL integration tests",
+    "Live SMTP/S3/AI/OAuth",
+    "Other operating systems",
+    "Packaged docking/floating and native dialogs",
+    "Rust 1.94 execution",
+    "Unavailable recorded local UNGE upstream snapshot",
+    "Git widget explicit upstream license"
+  ],
+  "application": "complete",
+  "source_guards": {
+    "komyaku_baseline_before_application": true,
+    "symbio_dependency_closure_unchanged": true,
+    "concurrent_symbio_ui_docs_detected_and_untouched": true,
+    "unrelated_komyaku_sources_preserved": true,
+    "adopted_files_match_tested_snapshot": true
+  },
+  "final_frozen_install": 0,
+  "final_bun": {
+    "passed": 686,
+    "skipped": 25,
+    "failed": 0
+  },
+  "git_diff_check": 0
+}

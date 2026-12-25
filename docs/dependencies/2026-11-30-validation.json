@@ -1,0 +1,173 @@
+{
+  "rust": {
+    "rust-check": 0,
+    "rust-test": 0,
+    "story-check": 0,
+    "gpu": 0
+  },
+  "pinned_bun_1.4.0": {
+    "install": 0,
+    "test": 0,
+    "check": 0,
+    "build": 0,
+    "story-build": 0,
+    "story-test": 0
+  },
+  "bun": {
+    "test": 686,
+    "skip": 25,
+    "check": 0,
+    "build": 0
+  },
+  "desktop_rust": {
+    "passed": 89,
+    "ignored": 1
+  },
+  "sample": {
+    "js_passed": 73,
+    "rust_passed": 230,
+    "rust_ignored": 21
+  },
+  "gpu_passed": 3,
+  "chrome_e2e_passed": 60,
+  "acl_boundary_passed": 10,
+  "acl_review": {
+    "core:app": {
+      "added_permissions": [
+        "deny-remove-profile",
+        "deny-fetch-profile-identifiers",
+        "allow-remove-profile",
+        "allow-fetch-profile-identifiers"
+      ],
+      "default_before": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin.",
+        "permissions": [
+          "allow-version",
+          "allow-name",
+          "allow-tauri-version",
+          "allow-identifier",
+          "allow-bundle-type",
+          "allow-register-listener",
+          "allow-remove-listener",
+          "allow-supports-multiple-windows"
+        ]
+      },
+      "default_after": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin.",
+        "permissions": [
+          "allow-version",
+          "allow-name",
+          "allow-tauri-version",
+          "allow-identifier",
+          "allow-bundle-type",
+          "allow-register-listener",
+          "allow-remove-listener",
+          "allow-supports-multiple-windows"
+        ]
+      }
+    },
+    "core:path": {
+      "added_permissions": [
+        "allow-resolve-external-bin",
+        "deny-resolve-external-bin"
+      ],
+      "default_before": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin, which enables all commands.",
+        "permissions": [
+          "allow-resolve-directory",
+          "allow-resolve",
+          "allow-normalize",
+          "allow-join",
+          "allow-dirname",
+          "allow-extname",
+          "allow-basename",
+          "allow-is-absolute"
+        ]
+      },
+      "default_after": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin, which enables all commands.",
+        "permissions": [
+          "allow-resolve-directory",
+          "allow-resolve-external-bin",
+          "allow-resolve",
+          "allow-normalize",
+          "allow-join",
+          "allow-dirname",
+          "allow-extname",
+          "allow-basename",
+          "allow-is-absolute"
+        ]
+      }
+    },
+    "core:tray": {
+      "added_permissions": [
+        "allow-show-menu",
+        "deny-set-native-icon",
+        "deny-set-show-menu-on-right-click",
+        "allow-set-show-menu-on-right-click",
+        "deny-show-menu",
+        "allow-set-icon-templated",
+        "allow-set-native-icon",
+        "deny-set-icon-templated"
+      ],
+      "default_before": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin, which enables all commands.",
+        "permissions": [
+          "allow-new",
+          "allow-get-by-id",
+          "allow-remove-by-id",
+          "allow-set-icon",
+          "allow-set-menu",
+          "allow-set-tooltip",
+          "allow-set-title",
+          "allow-set-visible",
+          "allow-set-temp-dir-path",
+          "allow-set-icon-as-template",
+          "allow-set-icon-with-as-template",
+          "allow-set-show-menu-on-left-click"
+        ]
+      },
+      "default_after": {
+        "identifier": "default",
+        "description": "Default permissions for the plugin, which enables all commands.",
+        "permissions": [
+          "allow-new",
+          "allow-get-by-id",
+          "allow-remove-by-id",
+          "allow-set-icon",
+          "allow-set-menu",
+          "allow-set-tooltip",
+          "allow-set-title",
+          "allow-set-visible",
+          "allow-set-temp-dir-path",
+          "allow-set-icon-templated",
+          "allow-set-native-icon",
+          "allow-set-show-menu-on-left-click",
+          "allow-set-show-menu-on-right-click",
+          "allow-show-menu",
+          "allow-set-icon-as-template",
+          "allow-set-icon-with-as-template"
+        ]
+      }
+    }
+  },
+  "prereleases": 0,
+  "application": "complete",
+  "source_guards": {
+    "baseline_project_and_symbio": true,
+    "unrelated_sources_preserved": true,
+    "adopted_files_match_snapshot": true
+  },
+  "final_frozen_install": 0,
+  "final_bun": {
+    "passed": 686,
+    "skipped": 25,
+    "failed": 0
+  },
+  "git_diff_check": 0
+}

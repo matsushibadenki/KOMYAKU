@@ -79,13 +79,14 @@ pub(crate) async fn migrate(tx: &mut Transaction<'_, Sqlite>) -> Result<(), sqlx
             &["created_at", "updated_at"][..],
         ),
     ] {
+        // SQL identifiers come only from the fixed table/column lists above, never IPC input.
         let existing: Vec<(i64, String, String, i64, Option<String>, i64)> =
-            sqlx::query_as(&format!("PRAGMA table_info({table})"))
+            sqlx::query_as(sqlx::AssertSqlSafe(format!("PRAGMA table_info({table})")))
                 .fetch_all(&mut **tx)
                 .await?;
         for column in columns {
             if !existing.iter().any(|row| row.1 == *column) {
-                sqlx::query(&format!("ALTER TABLE {table} ADD COLUMN {column} TEXT"))
+                sqlx::query(sqlx::AssertSqlSafe(format!("ALTER TABLE {table} ADD COLUMN {column} TEXT")))
                     .execute(&mut **tx)
                     .await?;
             }
@@ -299,7 +300,7 @@ mod tests {
             ),
         ] {
             for column in columns {
-                sqlx::query(&format!("ALTER TABLE {table} DROP COLUMN {column}"))
+                sqlx::query(sqlx::AssertSqlSafe(format!("ALTER TABLE {table} DROP COLUMN {column}")))
                     .execute(&db)
                     .await
                     .unwrap();

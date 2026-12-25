@@ -1,0 +1,36 @@
+{
+  "sql": {
+    "source": "https://github.com/tauri-apps/plugins-workspace/releases/tag/sql-v2.7.0",
+    "decision": "Adopt plugin 2.7.0 together with SQLx 0.9.1 and libsqlite3-sys 0.40.0. Raise documented/declarative desktop Rust floor to 1.94. Audit dynamic SQL identifiers, all from fixed source lists; use AssertSqlSafe only there and in fixed test fixtures. Keep values bound and preserve existing migrations/transaction behavior."
+  },
+  "sqlx": {
+    "source": "https://docs.rs/crate/sqlx/0.9.1/source/CHANGELOG.md",
+    "decision": "Reviewed 0.9 breaking changes: SqlSafeStr, SQLite value/thread-safety, migration interfaces and MSRV. Existing static/bound queries stay unchanged; no unsafe extension loading enabled."
+  },
+  "wgpu": {
+    "source": "https://github.com/gfx-rs/wgpu/releases/tag/v31.0.0",
+    "decision": "Defer 27.0.1 to 31.0.1 until staged Surface/pipeline migrations and packaged native QA. New default_queue/texture swizzle fields, Metal premultiplied alpha and removal of parking_lot feature require a coordinated renderer migration across intervening majors."
+  },
+  "lopdf": {
+    "source": "https://github.com/J-F-Liu/lopdf/releases/tag/v0.48.0",
+    "decision": "Adopt dev-only PDF parser 0.48.0, validate existing generated PDFs and extracted text in workspace tests; no production PDF writer switch."
+  },
+  "vite": {
+    "source": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+    "decision": "Adopt 8.4.1, test Bun 1.4.0 plus current runtime, build and Chrome. Verify actual shipped lock graph has no prereleases; upstream development-only prerelease entries in notes are not installed dependencies."
+  },
+  "i18next": {
+    "source": "https://github.com/i18next/i18next/releases/tag/v27.2.11",
+    "decision": "Adopt formatter fix with empty-string translation regression retained."
+  },
+  "prosemirror": {
+    "sources": [
+      "https://github.com/ProseMirror/prosemirror-history/blob/master/CHANGELOG.md",
+      "https://github.com/ProseMirror/prosemirror-view/blob/master/CHANGELOG.md"
+    ],
+    "decision": "Inspected publisher changelogs in installed 1.5.3/1.44.1 packages: history selection retention and Safari composition/click fixes. Existing editor and E2E regressions validate integration."
+  },
+  "vendor": {
+    "decision": "Retain provenance, local snapshot/text/rendering modifications and MIT/Apache licenses. Upgrade unge-acx sha2 0.10 to 0.11.3 and add independent known SHA-256 wire vectors. Recorded local upstream path unavailable; no upstream snapshot replacement. Git widget upstream license remains unconfirmed. sha2 0.11 removes digest-wide LowerHex; explicitly encode each digest byte as two lowercase hex digits."
+  }
+}

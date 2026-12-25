@@ -16,7 +16,8 @@ async function setup(page) {
     export const prepareEditorStoryScope=async document=>({document});
     export const stageStoryAgentReview=async(scope,operations)=>{
       const r={reviewId:'review-1',status:'review',before:{document:scope.document},after:{document:operations[0].document},
-        proposal:{commandJson:JSON.stringify({operations})}};localStorage.setItem(key,JSON.stringify(r));return r;};
+        proposal:{commandJson:JSON.stringify({operations}),baseVersionId:'00000000-0000-4000-8000-000000000002',
+          branchId:'00000000-0000-4000-8000-000000000003',baseSnapshotHash:'ab'.repeat(32)}};localStorage.setItem(key,JSON.stringify(r));return r;};
     export const rejectStoryAgentReview=async()=>{const r=read();r.status='rejected';localStorage.setItem(key,JSON.stringify(r));};
     export const attemptStoryAgentReview=async()=>{
       const r=read();if(r.status==='adopted')return {replayed:true};
@@ -70,6 +71,11 @@ for (const width of [1100, 390]) {
     await page.reload();
     await page.getByRole('button', { name: '提案 1', exact: true }).click();
     await expect(page.locator('.story-agent-diff')).toContainText('Agent review restored');
+    await page.getByText('提案の根拠', { exact: true }).click();
+    const source = page.locator('.story-agent-source');
+    for (const value of ['00000000-0000-4000-8000-000000000002', '00000000-0000-4000-8000-000000000003', 'ab'.repeat(32)]) {
+      await expect(source.getByText(value, { exact: true })).toBeVisible();
+    }
     await page.screenshot({ path: '/tmp/komyaku-agent-review-' + width + '.png' });
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.getByRole('button', { name: '採用', exact: true }).click();
