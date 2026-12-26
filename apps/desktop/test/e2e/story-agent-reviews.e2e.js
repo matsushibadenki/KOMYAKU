@@ -91,3 +91,26 @@ for (const width of [1100, 390]) {
     expect(errors).toEqual([]);
   });
 }
+
+test('delayed proposal file read cannot stage into a subsequently opened document', async ({ page }) => {
+  await setup(page);
+  await page.evaluate(() => {
+    const original = File.prototype.text;
+    File.prototype.text = function () {
+      return new Promise((resolve, reject) => {
+        window.releaseProposalFile = () => original.call(this).then(resolve, reject);
+      });
+    };
+  });
+  await page.getByRole('button', { name: 'Agentレビュー' }).click();
+  await page.locator('.story-agent-panel input[type=file]').setInputFiles({
+    name: 'proposal.json', mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify({ operations: [] }))
+  });
+  await expect.poll(() => page.evaluate(() => typeof window.releaseProposalFile)).toBe('function');
+  await page.getByRole('button', { name: '新しい文書', exact: true }).click();
+  await expect(page.locator('.app-footer .persistence-status')).toHaveAttribute('data-state', 'saved');
+  await page.evaluate(() => window.releaseProposalFile());
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('komyaku-e2e-agent-review'))).toBeNull();
+  await expect(page.locator('.story-agent-diff')).toHaveCount(0);
+});

@@ -23,7 +23,7 @@ export function StoryAgentPanel({ documentId, native, busy, options, onStage, on
     if (seq !== sequence.current) return;
     setRows(next);
     if (next.length) setOpen(true);
-    if (review && !next.some(r => r.reviewId === review.reviewId)) setReview(null);
+    setReview(current => current && !next.some(r => r.reviewId === current.reviewId) ? null : current);
   };
   useEffect(() => {
     setReview(null); setRows([]); setStatus('idle'); setWorking(false);
@@ -39,16 +39,21 @@ export function StoryAgentPanel({ documentId, native, busy, options, onStage, on
   };
   const importProposal = async event => {
     const file = event.target.files?.[0]; event.target.value = '';
-    if (!file) return;
+    if (!file || busy || working || !native) return;
+    const seq = ++sequence.current;
     setWorking(true);
     try {
       if (file.size > 24 * 1024 * 1024) throw new Error();
-      const input = JSON.parse(await file.text());
+      const text = await file.text();
+      if (seq !== sequence.current) return;
+      const input = JSON.parse(text);
       if (!input || Object.keys(input).length !== 1 || !Array.isArray(input.operations)) throw new Error();
       const staged = await onStage(input.operations);
+      if (seq !== sequence.current) return;
       if (!staged) throw new Error();
-      setReview(staged); setStatus('review'); await refresh();
-    } catch { setStatus('error'); } finally { setWorking(false); }
+      setReview(staged); setStatus('review'); setWorking(false); await refresh();
+    } catch { if (seq === sequence.current) setStatus('error'); }
+    finally { if (seq === sequence.current) setWorking(false); }
   };
   const adopt = async () => {
     setWorking(true); onPending(true);
